@@ -1,5 +1,115 @@
 [
  {
+  "id": "external--d33b301b-2b58-406b-91df-e83c25f6ec22",
+  "company_name": "Government of Nova Scotia",
+  "title": "Agricultural Data Solutions Intern",
+  "url": "https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors&utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Bible Hill, NS, Canada"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798022411,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "d33b301b-2b58-406b-91df-e83c25f6ec22"
+  },
+  "understudy_url": ""
+ },
+ {
+  "id": "eightfold-lockheedmartin-996478698431",
+  "company_name": "Lockheed Martin",
+  "title": "FPGA Design or Verification Intern - Graduate Student",
+  "url": "https://lockheedmartin.eightfold.ai/careers/job/996478698431?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Sunnyvale, CA, US",
+   "Highlands Ranch, CO, US"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798019989,
+  "date_updated": 1798025554,
+  "category": "hardware",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": false,
+  "source": {
+   "ats": "eightfold",
+   "board": "lockheedmartin",
+   "job_id": "996478698431"
+  },
+  "understudy_url": "https://understudy.live/apply/41986045?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "external--2f69dbba-b8cc-452e-aff5-5b9d0857d3cc",
+  "company_name": "Chubb",
+  "title": "Summer Intern - Analytics",
+  "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Markham, ON, Canada"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797984090,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "2f69dbba-b8cc-452e-aff5-5b9d0857d3cc"
+  },
+  "understudy_url": ""
+ },
+ {
+  "id": "ashby-heron-power-2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48",
+  "company_name": "Heron Power",
+  "title": "Electronics Design Engineer Intern",
+  "url": "https://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Scotts Valley, CA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797984000,
+  "date_updated": 1798025554,
+  "category": "hardware",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "ashby",
+   "board": "heron-power",
+   "job_id": "2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48"
+  },
+  "understudy_url": "https://understudy.live/apply/41941890?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "external--300e0479-d9e4-4c27-b902-647afef87bfd",
   "company_name": "Kepler Communications",
   "title": "Embedded Software Engineer Intern",
@@ -10,7 +120,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797982298,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -38,7 +148,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797982220,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -67,7 +177,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797982218,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -95,7 +205,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797982070,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -121,7 +231,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797981103,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -149,7 +259,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797980702,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -177,7 +287,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797980692,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -203,7 +313,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797980691,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -219,6 +329,35 @@
   "understudy_url": ""
  },
  {
+  "id": "greenhouse-samsungresearchamericainternship-8989888002",
+  "company_name": "Samsung Research America Internship",
+  "title": "2027 Summer Intern, SoC Modeling",
+  "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "665 Clyde Avenue, Mountain View,  CA, USA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797980487,
+  "date_updated": 1798025554,
+  "category": "hardware",
+  "terms": [
+   "Summer 2027"
+  ],
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "greenhouse",
+   "board": "samsungresearchamericainternship",
+   "job_id": "8989888002"
+  },
+  "understudy_url": "https://understudy.live/apply/41842206?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "smartrecruiters-westerndigital-744000168625309",
   "company_name": "Western Digital",
   "title": "Summer 2027 Internship - Information Technology",
@@ -229,7 +368,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797976974,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -245,20 +384,20 @@
   "understudy_url": "https://understudy.live/apply/41804936?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "external--2a7d3b7c-58c2-4ab0-a7d5-eff7af6fa264",
+  "id": "greenhouse-tapestryenergy-8995772002",
   "company_name": "Tapestry",
-  "title": "Software Engineer Intern - Backend",
+  "title": "2027 Intern, Software Engineering (Backend)",
   "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "NYC"
+   "New York, NY"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797976675,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
-   "Unspecified"
+   "Summer 2027"
   ],
   "degrees": [
    "Bachelor's",
@@ -267,25 +406,24 @@
   "sponsorship": "Other",
   "on_simplify": true,
   "source": {
-   "ats": "external",
-   "board": "",
-   "job_id": "2a7d3b7c-58c2-4ab0-a7d5-eff7af6fa264"
+   "ats": "greenhouse",
+   "board": "tapestryenergy",
+   "job_id": "8995772002"
   },
-  "understudy_url": ""
+  "understudy_url": "https://understudy.live/apply/41873760?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "external--656714f0-d110-4133-a1f4-b721d30da10e",
+  "id": "greenhouse-cylndrstudios-8510153",
   "company_name": "CYLNDR Studios",
-  "title": "Junior Developer Intern",
+  "title": "CYLNDR Studios Internship - Jr. Developer",
   "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Durham, NC",
-   "NYC"
+   "Durham, NC, New York, NY"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797976162,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -294,11 +432,11 @@
   "sponsorship": "Other",
   "on_simplify": true,
   "source": {
-   "ats": "external",
-   "board": "",
-   "job_id": "656714f0-d110-4133-a1f4-b721d30da10e"
+   "ats": "greenhouse",
+   "board": "cylndrstudios",
+   "job_id": "8510153"
   },
-  "understudy_url": ""
+  "understudy_url": "https://understudy.live/apply/41873761?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "meta-meta-954075164459022",
@@ -311,7 +449,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797974862,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -340,14 +478,18 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797973284,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
   ],
-  "degrees": [],
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
   "sponsorship": "Other",
-  "on_simplify": false,
+  "on_simplify": true,
   "source": {
    "ats": "greenhouse",
    "board": "elementbiosciences",
@@ -366,7 +508,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797969078,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -393,7 +535,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797968701,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -419,7 +561,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797968330,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -447,7 +589,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797968033,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -475,7 +617,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797967672,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -501,7 +643,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797967598,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -530,7 +672,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797966686,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -558,7 +700,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797965708,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -587,7 +729,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797962599,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -615,7 +757,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797962492,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -643,7 +785,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797962144,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -669,7 +811,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797959505,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -698,7 +840,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797958559,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -727,7 +869,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797956577,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -753,7 +895,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797956149,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -781,7 +923,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797955285,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -810,7 +952,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797953511,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -838,7 +980,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797948077,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -867,7 +1009,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797940800,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -893,7 +1035,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797940800,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -919,7 +1061,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797940800,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -945,7 +1087,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797908130,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -973,7 +1115,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905711,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -1001,7 +1143,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905706,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -1029,7 +1171,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905705,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -1057,7 +1199,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905704,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1083,7 +1225,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905691,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1111,7 +1253,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905688,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1139,7 +1281,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905662,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -1167,7 +1309,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905657,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -1195,7 +1337,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905656,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1223,7 +1365,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905656,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1252,7 +1394,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905653,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1281,7 +1423,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905652,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1309,7 +1451,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905652,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1338,7 +1480,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905651,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1366,7 +1508,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905645,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1395,7 +1537,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905641,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1425,7 +1567,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905639,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1453,7 +1595,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905639,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1487,7 +1629,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905635,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -1515,7 +1657,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905634,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1543,7 +1685,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905629,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1572,7 +1714,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905626,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -1601,7 +1743,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905616,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1630,7 +1772,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905612,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1659,7 +1801,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905609,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1689,7 +1831,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905608,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -1718,7 +1860,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905608,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1749,7 +1891,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905607,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1778,7 +1920,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905606,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1807,7 +1949,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905606,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1837,7 +1979,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905595,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1866,7 +2008,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797901359,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -1892,7 +2034,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797898439,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1920,7 +2062,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897983,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1938,6 +2080,34 @@
   "understudy_url": ""
  },
  {
+  "id": "workday-faithtechnologies|fti-r13513",
+  "company_name": "Faithtechnologies",
+  "title": "Data Engineering Intern",
+  "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Menasha, WI"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797897600,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "faithtechnologies|fti",
+   "job_id": "R13513"
+  },
+  "understudy_url": "https://understudy.live/apply/41873762?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-leidos|external-r-00199781",
   "company_name": "Leidos",
   "title": "AI/Automation Development Intern - Assessment & Authorization",
@@ -1948,7 +2118,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1978,7 +2148,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2007,7 +2177,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -2026,6 +2196,65 @@
   "understudy_url": "https://understudy.live/apply/41754051?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workable-infleqtion-eb77de8198",
+  "company_name": "Infleqtion",
+  "title": "Summer 2027 Internship - Quantum Software (QSW)",
+  "url": "https://apply.workable.com/j/EB77DE8198?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Chicago, Illinois, United States"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797897600,
+  "date_updated": 1798025554,
+  "category": "swe",
+  "terms": [
+   "Summer 2027"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workable",
+   "board": "infleqtion",
+   "job_id": "EB77DE8198"
+  },
+  "understudy_url": "https://understudy.live/apply/41839251?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-pnc|external-r244977-1",
+  "company_name": "PNC",
+  "title": "Technology Undergraduate Intern",
+  "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Cleveland, OH",
+   "Birmingham, AL",
+   "Dallas, TX",
+   "Pittsburgh, PA",
+   "Phoenix, AZ",
+   "Denver, CO"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797897600,
+  "date_updated": 1798025554,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "pnc|External",
+   "job_id": "R244977-1"
+  },
+  "understudy_url": "https://understudy.live/apply/41612120?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-avav|avav-8620",
   "company_name": "AVAV",
   "title": "Software Engineer Intern",
@@ -2036,7 +2265,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -2055,105 +2284,17 @@
   "understudy_url": "https://understudy.live/apply/41754054?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-pnc|external-r244977-1",
-  "company_name": "PNC",
-  "title": "Technology Undergraduate Intern",
-  "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1?utm_source=understudy&ref=understudy-list",
+  "id": "workday-faithtechnologies|fti-r13516",
+  "company_name": "Faithtechnologies",
+  "title": "AI Engineer Intern",
+  "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Cleveland, OH",
-   "Birmingham, AL",
-   "Dallas, TX",
-   "Pittsburgh, PA",
-   "Phoenix, AZ",
-   "Denver, CO"
+   "Menasha, WI"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "pnc|External",
-   "job_id": "R244977-1"
-  },
-  "understudy_url": "https://understudy.live/apply/41612120?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workable-infleqtion-eb77de8198",
-  "company_name": "Infleqtion",
-  "title": "Summer 2027 Internship - Quantum Software (QSW)",
-  "url": "https://apply.workable.com/j/EB77DE8198?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Chicago, Illinois, United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797897600,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Summer 2027"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "workable",
-   "board": "infleqtion",
-   "job_id": "EB77DE8198"
-  },
-  "understudy_url": "https://understudy.live/apply/41839251?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "ashby-alterra-labs-2e1bc073-1526-4ed5-813d-7c961240c18c",
-  "company_name": "Alterra Labs",
-  "title": "Research Fellow (PhD)",
-  "url": "https://jobs.ashbyhq.com/Alterra-Labs/2e1bc073-1526-4ed5-813d-7c961240c18c?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "New York City"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797897600,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "ashby",
-   "board": "alterra-labs",
-   "job_id": "2e1bc073-1526-4ed5-813d-7c961240c18c"
-  },
-  "understudy_url": "https://understudy.live/apply/41754044?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-roche|roche-ext-202612-131848",
-  "company_name": "Roche (Genentech)",
-  "title": "North America Data Support Intern",
-  "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Branchburg, NJ"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2165,36 +2306,67 @@
   "on_simplify": true,
   "source": {
    "ats": "workday",
-   "board": "roche|roche-ext",
-   "job_id": "202612-131848"
+   "board": "faithtechnologies|fti",
+   "job_id": "R13516"
   },
-  "understudy_url": "https://understudy.live/apply/41754042?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/41873763?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-riotinto|riotinto_careers-r73032",
-  "company_name": "Riotinto",
-  "title": "Data Engineer Intern",
-  "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032?utm_source=understudy&ref=understudy-list",
+  "id": "workday-pae|amentum_careers-r0179117",
+  "company_name": "PAE",
+  "title": "Software Engineer Intern",
+  "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Superior, AZ"
+   "Huntsville, AL"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
-  "category": "data",
+  "date_updated": 1798025554,
+  "category": "swe",
   "terms": [
    "Unspecified"
   ],
-  "degrees": [],
+  "degrees": [
+   "Bachelor's"
+  ],
   "sponsorship": "Other",
   "on_simplify": true,
   "source": {
    "ats": "workday",
-   "board": "riotinto|riotinto_careers",
-   "job_id": "R73032"
+   "board": "pae|amentum_careers",
+   "job_id": "R0179117"
   },
-  "understudy_url": "https://understudy.live/apply/41754045?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/41873765?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-bloomenergy|bloomenergycareers-jr-25946",
+  "company_name": "Bloomenergy",
+  "title": "System Test Engineering Software Intern",
+  "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Fremont, CA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797897600,
+  "date_updated": 1798025554,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "bloomenergy|bloomenergycareers",
+   "job_id": "JR-25946"
+  },
+  "understudy_url": "https://understudy.live/apply/41873768?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "workday-itw|external-jr11781",
@@ -2223,7 +2395,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -2251,7 +2423,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2280,7 +2452,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -2309,7 +2481,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -2328,6 +2500,145 @@
   "understudy_url": "https://understudy.live/apply/41754055?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "ashby-alterra-labs-2e1bc073-1526-4ed5-813d-7c961240c18c",
+  "company_name": "Alterra Labs",
+  "title": "Research Fellow (PhD)",
+  "url": "https://jobs.ashbyhq.com/Alterra-Labs/2e1bc073-1526-4ed5-813d-7c961240c18c?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "New York City"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797897600,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "ashby",
+   "board": "alterra-labs",
+   "job_id": "2e1bc073-1526-4ed5-813d-7c961240c18c"
+  },
+  "understudy_url": "https://understudy.live/apply/41754044?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-roche|roche-ext-202612-131848",
+  "company_name": "Roche (Genentech)",
+  "title": "North America Data Support Intern",
+  "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Branchburg, NJ"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797897600,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "roche|roche-ext",
+   "job_id": "202612-131848"
+  },
+  "understudy_url": "https://understudy.live/apply/41754042?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-faithtechnologies|fti-r13511-1",
+  "company_name": "Faithtechnologies",
+  "title": "Digital Analyst Intern",
+  "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Menasha, WI"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797897600,
+  "date_updated": 1798025554,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "faithtechnologies|fti",
+   "job_id": "R13511-1"
+  },
+  "understudy_url": "https://understudy.live/apply/41873764?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-snc|snc_external_career_site-r0031254",
+  "company_name": "SNC",
+  "title": "AI Intern",
+  "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Lone Tree, CO"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797897600,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "snc|snc_external_career_site",
+   "job_id": "R0031254"
+  },
+  "understudy_url": "https://understudy.live/apply/41941889?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-riotinto|riotinto_careers-r73032",
+  "company_name": "Riotinto",
+  "title": "Data Engineer Intern",
+  "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Superior, AZ"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797897600,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "riotinto|riotinto_careers",
+   "job_id": "R73032"
+  },
+  "understudy_url": "https://understudy.live/apply/41754045?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "eightfold-paypal-274924182109",
   "company_name": "PayPal",
   "title": "Cyber Security Engineer – Intern",
@@ -2338,7 +2649,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -2365,7 +2676,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2391,7 +2702,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2420,7 +2731,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -2449,7 +2760,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2475,7 +2786,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2501,7 +2812,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2529,7 +2840,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2555,7 +2866,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -2584,7 +2895,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -2603,90 +2914,6 @@
   "understudy_url": ""
  },
  {
-  "id": "external--fe0db99d-61fa-402c-8cf8-e0d2df0d44d3",
-  "company_name": "Faith Technologies",
-  "title": "Data Engineering Intern",
-  "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Menasha, WI"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797897600,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "external",
-   "board": "",
-   "job_id": "fe0db99d-61fa-402c-8cf8-e0d2df0d44d3"
-  },
-  "understudy_url": ""
- },
- {
-  "id": "external--d436c6e6-d816-44ff-bbdc-3ac270816638",
-  "company_name": "Faith Technologies",
-  "title": "AI Engineer Intern",
-  "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Menasha, WI"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797897600,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "external",
-   "board": "",
-   "job_id": "d436c6e6-d816-44ff-bbdc-3ac270816638"
-  },
-  "understudy_url": ""
- },
- {
-  "id": "external--79149403-796b-4740-82cb-c6bdfe62e985",
-  "company_name": "Faith Technologies",
-  "title": "Digital Analyst Intern",
-  "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Menasha, WI"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797897600,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "external",
-   "board": "",
-   "job_id": "79149403-796b-4740-82cb-c6bdfe62e985"
-  },
-  "understudy_url": ""
- },
- {
   "id": "external--2f738a0e-23c8-4541-b02d-a7e3c225935e",
   "company_name": "Amentum",
   "title": "Software Engineer Intern",
@@ -2697,7 +2924,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -2715,46 +2942,20 @@
   "understudy_url": ""
  },
  {
-  "id": "external--f865983d-c272-4cf2-a8bb-45bb67716c6e",
-  "company_name": "Crane Co.",
-  "title": "Operations Analyst Intern",
-  "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198?utm_source=understudy&ref=understudy-list",
+  "id": "external--7befe349-be7c-4b78-b42d-f6d92a0f8b03",
+  "company_name": "Rio Tinto",
+  "title": "Data Engineer Intern",
+  "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Lynnwood, WA"
+   "Montreal, QC, Canada",
+   "Labrador City, NL, Canada",
+   "Sept-Iles, QC, Canada"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "external",
-   "board": "",
-   "job_id": "f865983d-c272-4cf2-a8bb-45bb67716c6e"
-  },
-  "understudy_url": ""
- },
- {
-  "id": "external--f082c9e2-00a0-4f14-8c76-7e7e380d2a6e",
-  "company_name": "Bloom Energy",
-  "title": "System Test Engineering Software Intern",
-  "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Fremont, CA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797897600,
-  "date_updated": 1797985862,
-  "category": "swe",
   "terms": [
    "Unspecified"
   ],
@@ -2767,7 +2968,36 @@
   "source": {
    "ats": "external",
    "board": "",
-   "job_id": "f082c9e2-00a0-4f14-8c76-7e7e380d2a6e"
+   "job_id": "7befe349-be7c-4b78-b42d-f6d92a0f8b03"
+  },
+  "understudy_url": ""
+ },
+ {
+  "id": "external--2a67fd79-f2d6-4631-b700-19f70e2cba65",
+  "company_name": "Tencent",
+  "title": "Researcher Intern",
+  "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Researcher-Intern_R108545?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Palo Alto, CA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797897600,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "2a67fd79-f2d6-4631-b700-19f70e2cba65"
   },
   "understudy_url": ""
  },
@@ -2782,7 +3012,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897448,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2810,7 +3040,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897447,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -2836,7 +3066,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897425,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2864,7 +3094,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897128,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2892,7 +3122,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797896839,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2921,7 +3151,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797896139,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -2949,7 +3179,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797895740,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2975,7 +3205,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797895737,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3001,7 +3231,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797895737,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3027,7 +3257,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797895714,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -3055,7 +3285,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797894705,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3073,34 +3303,6 @@
   "understudy_url": ""
  },
  {
-  "id": "external--24c0fc9e-c4e3-43da-a0da-dcc8e6f86c71",
-  "company_name": "Synopsys",
-  "title": "AI for Power and Ground Design Intern",
-  "url": "https://synopsys.avature.net/careers/JobDetail/20154?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Sunnyvale, CA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797894328,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "external",
-   "board": "",
-   "job_id": "24c0fc9e-c4e3-43da-a0da-dcc8e6f86c71"
-  },
-  "understudy_url": ""
- },
- {
   "id": "external--c40ec364-8064-4f13-a84e-daa57dbf68c2",
   "company_name": "Corbion",
   "title": "Data Lab Intern",
@@ -3111,7 +3313,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797894280,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3137,7 +3339,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797893733,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3163,7 +3365,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797893466,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3190,7 +3392,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797892591,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -3219,7 +3421,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797890808,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -3251,7 +3453,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797888126,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3277,7 +3479,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797888056,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3303,7 +3505,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797887146,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -3329,7 +3531,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797887090,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -3355,7 +3557,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797885372,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -3381,7 +3583,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797885338,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3407,7 +3609,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797884451,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -3433,7 +3635,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797884334,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3459,7 +3661,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797883936,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -3486,7 +3688,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797883441,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3514,7 +3716,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797883381,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3541,7 +3743,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797883292,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3567,7 +3769,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797882710,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -3595,7 +3797,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797882647,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3624,7 +3826,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797882271,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3652,7 +3854,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797882097,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3680,7 +3882,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797881749,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3706,7 +3908,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797881749,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3732,7 +3934,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797881446,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3758,7 +3960,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797880969,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3787,7 +3989,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797880625,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -3815,7 +4017,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797880420,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -3843,7 +4045,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797879240,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3869,7 +4071,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797878602,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3888,34 +4090,6 @@
   "understudy_url": "https://understudy.live/apply/41191899?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "smartrecruiters-henryfordhealth1-3743990017565686",
-  "company_name": "Henry Ford Health",
-  "title": "2027 Summer College Intern Data Analytics (Hybrid in Troy, MI) - Health Alliance Plan",
-  "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Troy, MI, United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797876726,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Summer 2027"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "smartrecruiters",
-   "board": "HenryFordHealth1",
-   "job_id": "3743990017565686"
-  },
-  "understudy_url": "https://understudy.live/apply/41231230?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "greenhouse-motional-8240747003",
   "company_name": "Motional",
   "title": "2027 Research Engineering Intern – PhD – Infrastructure (Data Mining)",
@@ -3927,7 +4101,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797874828,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -3956,7 +4130,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797874386,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -3984,7 +4158,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797874111,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4011,7 +4185,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797872097,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -4040,7 +4214,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797869914,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4066,7 +4240,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797869145,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4094,7 +4268,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797869113,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4122,7 +4296,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797868892,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -4150,7 +4324,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797868413,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4179,7 +4353,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797868202,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -4208,7 +4382,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797867210,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4237,7 +4411,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797867210,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4267,7 +4441,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797866934,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4293,7 +4467,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797866817,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4322,7 +4496,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797865707,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -4350,7 +4524,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797865696,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4378,7 +4552,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797863557,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -4408,7 +4582,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797863480,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -4437,7 +4611,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797862867,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "pm",
   "terms": [
    "Summer 2027"
@@ -4466,7 +4640,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797859611,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4492,7 +4666,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797842777,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4518,7 +4692,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797829200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -4536,6 +4710,37 @@
   "understudy_url": ""
  },
  {
+  "id": "workday-statestreet|global-r-802460",
+  "company_name": "State Street",
+  "title": "Software Engineer/AI Engineering Technology Intern",
+  "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Boston, MA",
+   "Quincy, MA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797811200,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "statestreet|Global",
+   "job_id": "R-802460"
+  },
+  "understudy_url": "https://understudy.live/apply/41231223?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-santander|santandercareers-req1643055",
   "company_name": "Santander",
   "title": "Risk Model Development Intern",
@@ -4546,7 +4751,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -4574,7 +4779,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4603,7 +4808,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -4621,91 +4826,6 @@
   "understudy_url": "https://understudy.live/apply/41356277?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-asml|asmlext1-j-00361586",
-  "company_name": "ASML",
-  "title": "Algorithm Apps Engineer Intern",
-  "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "San Jose, CA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797811200,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "asml|asmlext1",
-   "job_id": "J-00361586"
-  },
-  "understudy_url": "https://understudy.live/apply/41231225?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-santander|santandercareers-req1643005",
-  "company_name": "Santander",
-  "title": "Digital Product Management Intern",
-  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Boston, MA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797811200,
-  "date_updated": 1797985862,
-  "category": "pm",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Does Not Offer Sponsorship",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "santander|SantanderCareers",
-   "job_id": "Req1643005"
-  },
-  "understudy_url": "https://understudy.live/apply/41231227?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-bah|bah_jobs-r0255712",
-  "company_name": "Booz Allen",
-  "title": "Software Engineer Intern",
-  "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "McLean, VA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797811200,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "bah|bah_jobs",
-   "job_id": "R0255712"
-  },
-  "understudy_url": "https://understudy.live/apply/41231235?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-tcbrands|callaway-careers-jr2023-17029",
   "company_name": "Tcbrands",
   "title": "Artificial Intelligence Intern",
@@ -4716,7 +4836,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4734,35 +4854,148 @@
   "understudy_url": "https://understudy.live/apply/41231238?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-statestreet|global-r-802460",
-  "company_name": "State Street",
-  "title": "Software Engineer/AI Engineering Technology Intern",
-  "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460?utm_source=understudy&ref=understudy-list",
+  "id": "workday-bah|bah_jobs-r0255712",
+  "company_name": "Booz Allen",
+  "title": "Software Engineer Intern",
+  "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Boston, MA",
-   "Quincy, MA"
+   "McLean, VA"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
-  "category": "data",
+  "date_updated": 1798025554,
+  "category": "swe",
   "terms": [
    "Unspecified"
   ],
   "degrees": [
-   "Bachelor's",
-   "Master's",
-   "PhD"
+   "Master's"
   ],
   "sponsorship": "Other",
   "on_simplify": true,
   "source": {
    "ats": "workday",
-   "board": "statestreet|Global",
-   "job_id": "R-802460"
+   "board": "bah|bah_jobs",
+   "job_id": "R0255712"
   },
-  "understudy_url": "https://understudy.live/apply/41231223?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/41231235?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-nvidia|nvidiaexternalcareersite-jr2031589",
+  "company_name": "NVIDIA",
+  "title": "Treasury Accounting AI Solution Engineer Intern",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Santa Clara, CA",
+   "United States"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797811200,
+  "date_updated": 1798025554,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "nvidia|NVIDIAExternalCareerSite",
+   "job_id": "JR2031589"
+  },
+  "understudy_url": "https://understudy.live/apply/41356279?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-asml|asmlext1-j-00362361",
+  "company_name": "ASML",
+  "title": "Software Engineer Intern",
+  "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Wilton, CT"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797811200,
+  "date_updated": 1798025554,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "asml|asmlext1",
+   "job_id": "J-00362361"
+  },
+  "understudy_url": "https://understudy.live/apply/41231242?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-alliance|nissanjobs-r00217433",
+  "company_name": "Alliance",
+  "title": "Customer Loyalty Data Analytics Intern",
+  "url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Franklin, TN"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797811200,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "alliance|nissanjobs",
+   "job_id": "R00217433"
+  },
+  "understudy_url": "https://understudy.live/apply/41356271?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-asml|asmlext1-j-00361586",
+  "company_name": "ASML",
+  "title": "Algorithm Apps Engineer Intern",
+  "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "San Jose, CA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797811200,
+  "date_updated": 1798025554,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "asml|asmlext1",
+   "job_id": "J-00361586"
+  },
+  "understudy_url": "https://understudy.live/apply/41231225?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "workday-insulet|insuletcareers-req-2026-18171",
@@ -4782,7 +5015,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4800,93 +5033,6 @@
   "understudy_url": "https://understudy.live/apply/41231245?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-nvidia|nvidiaexternalcareersite-jr2031589",
-  "company_name": "NVIDIA",
-  "title": "Treasury Accounting AI Solution Engineer Intern",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Santa Clara, CA",
-   "United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797811200,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "nvidia|NVIDIAExternalCareerSite",
-   "job_id": "JR2031589"
-  },
-  "understudy_url": "https://understudy.live/apply/41356279?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-alliance|nissanjobs-r00217433",
-  "company_name": "Alliance",
-  "title": "Customer Loyalty Data Analytics Intern",
-  "url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Franklin, TN"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797811200,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "alliance|nissanjobs",
-   "job_id": "R00217433"
-  },
-  "understudy_url": "https://understudy.live/apply/41356271?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-asml|asmlext1-j-00362361",
-  "company_name": "ASML",
-  "title": "Software Engineer Intern",
-  "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Wilton, CT"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797811200,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "asml|asmlext1",
-   "job_id": "J-00362361"
-  },
-  "understudy_url": "https://understudy.live/apply/41231242?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-geico|external-r0067025",
   "company_name": "GEICO",
   "title": "AI Applied Research & Machine Learning Intern",
@@ -4897,7 +5043,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4915,6 +5061,34 @@
   "understudy_url": "https://understudy.live/apply/41231237?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-santander|santandercareers-req1643005",
+  "company_name": "Santander",
+  "title": "Digital Product Management Intern",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Boston, MA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797811200,
+  "date_updated": 1798025554,
+  "category": "pm",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Does Not Offer Sponsorship",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "santander|SantanderCareers",
+   "job_id": "Req1643005"
+  },
+  "understudy_url": "https://understudy.live/apply/41231227?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "external--bf3a9d5a-4f0d-43a5-96ee-75a9bb708b03",
   "company_name": "SPAICE Technology",
   "title": "Computer Vision Intern",
@@ -4925,7 +5099,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4954,7 +5128,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4982,7 +5156,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -5008,7 +5182,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5034,7 +5208,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5063,7 +5237,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5091,7 +5265,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5119,7 +5293,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5149,7 +5323,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5178,7 +5352,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -5204,7 +5378,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -5230,7 +5404,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -5258,7 +5432,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -5286,7 +5460,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -5314,7 +5488,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5342,7 +5516,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5370,7 +5544,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -5398,7 +5572,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797802437,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -5425,7 +5599,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797724800,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5454,7 +5628,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797709935,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -5484,7 +5658,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797700418,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5511,7 +5685,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797693631,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5541,7 +5715,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797681600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5570,7 +5744,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797675202,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5598,7 +5772,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797639428,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5624,7 +5798,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797638400,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5650,7 +5824,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797638221,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5679,7 +5853,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797638221,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5708,7 +5882,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797638221,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5737,7 +5911,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797638221,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5766,7 +5940,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797638221,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5795,7 +5969,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797638178,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5825,7 +5999,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797638178,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5855,7 +6029,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797638177,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5884,7 +6058,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797637978,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5913,7 +6087,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797637978,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5942,7 +6116,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797637978,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5971,7 +6145,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797637978,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6000,7 +6174,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797637953,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6029,7 +6203,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797637624,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -6058,7 +6232,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797637624,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -6087,7 +6261,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797637623,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -6116,7 +6290,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797636972,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6144,7 +6318,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797635563,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6172,7 +6346,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797635495,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6200,7 +6374,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797635460,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6228,7 +6402,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797635455,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6256,7 +6430,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797635417,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6285,7 +6459,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797635367,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6312,7 +6486,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797635285,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6340,7 +6514,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797634046,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6366,7 +6540,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797633146,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6392,7 +6566,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797632948,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6421,7 +6595,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797631124,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6447,7 +6621,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797628897,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -6473,7 +6647,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797628301,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -6503,7 +6677,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797628068,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6532,7 +6706,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797627884,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "pm",
   "terms": [
    "Summer 2027"
@@ -6560,7 +6734,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797626559,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -6589,7 +6763,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797625955,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6617,7 +6791,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797624293,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6643,7 +6817,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797624150,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6671,7 +6845,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797624094,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6700,7 +6874,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797623757,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6729,7 +6903,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797623409,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -6759,7 +6933,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797623322,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6788,7 +6962,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797623271,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6816,7 +6990,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797623019,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6845,7 +7019,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797622748,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -6871,7 +7045,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797622412,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -6897,7 +7071,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797622221,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -6923,7 +7097,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797621850,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -6949,7 +7123,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797621737,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6977,7 +7151,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797620618,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -7003,7 +7177,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797620618,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -7029,7 +7203,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797620169,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "pm",
   "terms": [
    "Summer 2027"
@@ -7058,7 +7232,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797619500,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "pm",
   "terms": [
    "Summer 2027"
@@ -7087,7 +7261,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797619337,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -7116,7 +7290,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797618674,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -7145,7 +7319,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797617991,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7171,7 +7345,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797615789,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7200,7 +7374,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797615513,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -7226,7 +7400,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797613441,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7252,7 +7426,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797613432,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7278,7 +7452,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797613372,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -7304,7 +7478,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797610159,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7332,7 +7506,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797609877,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7360,7 +7534,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797607243,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7386,7 +7560,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797606927,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7415,7 +7589,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797606805,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7443,7 +7617,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797606804,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7472,7 +7646,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797604251,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7498,7 +7672,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797603917,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7526,7 +7700,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797602279,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7545,84 +7719,6 @@
   "understudy_url": "https://understudy.live/apply/40607920?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "oracle-fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-43143",
-  "company_name": "Nokia",
-  "title": "Mobile Network System Intern",
-  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43143?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797595200,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "oracle",
-   "board": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
-   "job_id": "43143"
-  },
-  "understudy_url": "https://understudy.live/apply/40759070?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9061",
-  "company_name": "Corsair",
-  "title": "Data Scientist Intern",
-  "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Milpitas, CA, United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797595200,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "oracle",
-   "board": "edix.fa.us2.oraclecloud.com|CX_1",
-   "job_id": "9061"
-  },
-  "understudy_url": "https://understudy.live/apply/40515202?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9071",
-  "company_name": "Corsair",
-  "title": "Finance Automation Engineer Intern",
-  "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9071?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Milpitas, CA, United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797595200,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "oracle",
-   "board": "edix.fa.us2.oraclecloud.com|CX_1",
-   "job_id": "9071"
-  },
-  "understudy_url": "https://understudy.live/apply/40610458?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9065",
   "company_name": "Corsair",
   "title": "Software Engineering: eCommerce Platform Intern",
@@ -7633,7 +7729,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797595200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7649,17 +7745,17 @@
   "understudy_url": "https://understudy.live/apply/40610444?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "oracle-fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-261496",
-  "company_name": "GM financial",
-  "title": "Intern - Software Development Engineer",
-  "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496?utm_source=understudy&ref=understudy-list",
+  "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9071",
+  "company_name": "Corsair",
+  "title": "Finance Automation Engineer Intern",
+  "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9071?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Irving, TX, United States"
+   "Milpitas, CA, United States"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797595200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7669,10 +7765,36 @@
   "on_simplify": false,
   "source": {
    "ats": "oracle",
-   "board": "fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
-   "job_id": "261496"
+   "board": "edix.fa.us2.oraclecloud.com|CX_1",
+   "job_id": "9071"
   },
-  "understudy_url": "https://understudy.live/apply/40671561?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/40610458?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9063",
+  "company_name": "Corsair",
+  "title": "Data Scientist Intern",
+  "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Milpitas, CA, United States"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797595200,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": false,
+  "source": {
+   "ats": "oracle",
+   "board": "edix.fa.us2.oraclecloud.com|CX_1",
+   "job_id": "9063"
+  },
+  "understudy_url": "https://understudy.live/apply/40610448?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "oracle-emit.fa.ca3.oraclecloud.com|cx_2001-100512",
@@ -7685,7 +7807,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797595200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -7701,6 +7823,32 @@
   "understudy_url": "https://understudy.live/apply/40828885?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "oracle-fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-261496",
+  "company_name": "GM financial",
+  "title": "Intern - Software Development Engineer",
+  "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Irving, TX, United States"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797595200,
+  "date_updated": 1798025554,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": false,
+  "source": {
+   "ats": "oracle",
+   "board": "fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
+   "job_id": "261496"
+  },
+  "understudy_url": "https://understudy.live/apply/40671561?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "amazon-amazon-10633796",
   "company_name": "Amazon",
   "title": "Mechatronics Robotics Apprentice",
@@ -7711,7 +7859,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797595200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -7727,6 +7875,32 @@
   "understudy_url": "https://understudy.live/apply/40850232?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "oracle-fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-43144",
+  "company_name": "Nokia",
+  "title": "Mobile Network System Intern",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43144?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "United States"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797595200,
+  "date_updated": 1798025554,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": false,
+  "source": {
+   "ats": "oracle",
+   "board": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
+   "job_id": "43144"
+  },
+  "understudy_url": "https://understudy.live/apply/40759071?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9058",
   "company_name": "Corsair",
   "title": "Customer Care IT Intern",
@@ -7737,7 +7911,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797595200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7763,7 +7937,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797595200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7789,7 +7963,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797595200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -7815,7 +7989,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797595200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7831,17 +8005,17 @@
   "understudy_url": "https://understudy.live/apply/40610430?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9027",
-  "company_name": "Corsair",
-  "title": "FP&A Data Scientist Intern",
-  "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9027?utm_source=understudy&ref=understudy-list",
+  "id": "oracle-fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-261488",
+  "company_name": "GM financial",
+  "title": "Intern - Data Engineer",
+  "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Milpitas, CA, United States"
+   "Fort Worth, TX, United States"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797595200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7851,88 +8025,10 @@
   "on_simplify": false,
   "source": {
    "ats": "oracle",
-   "board": "edix.fa.us2.oraclecloud.com|CX_1",
-   "job_id": "9027"
+   "board": "fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
+   "job_id": "261488"
   },
-  "understudy_url": "https://understudy.live/apply/40610419?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9038",
-  "company_name": "Corsair",
-  "title": "E-commerce Data Analytics Intern",
-  "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Milpitas, CA, United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797595200,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "oracle",
-   "board": "edix.fa.us2.oraclecloud.com|CX_1",
-   "job_id": "9038"
-  },
-  "understudy_url": "https://understudy.live/apply/40610423?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9042",
-  "company_name": "Corsair",
-  "title": "Jr. Front-End Developer Intern",
-  "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Milpitas, CA, United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797595200,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "oracle",
-   "board": "edix.fa.us2.oraclecloud.com|CX_1",
-   "job_id": "9042"
-  },
-  "understudy_url": "https://understudy.live/apply/40610428?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9064",
-  "company_name": "Corsair",
-  "title": "Site Reliability Engineering Intern",
-  "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9064?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Milpitas, CA, United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797595200,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "oracle",
-   "board": "edix.fa.us2.oraclecloud.com|CX_1",
-   "job_id": "9064"
-  },
-  "understudy_url": "https://understudy.live/apply/40610441?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/40594846?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9069",
@@ -7945,7 +8041,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797595200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7971,7 +8067,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797595200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7987,32 +8083,6 @@
   "understudy_url": "https://understudy.live/apply/40610451?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "oracle-fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-261488",
-  "company_name": "GM financial",
-  "title": "Intern - Data Engineer",
-  "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Fort Worth, TX, United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797595200,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "oracle",
-   "board": "fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
-   "job_id": "261488"
-  },
-  "understudy_url": "https://understudy.live/apply/40594846?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9067",
   "company_name": "Corsair",
   "title": "Software Engineering Intern: Web Platform",
@@ -8023,7 +8093,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797595200,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8039,6 +8109,110 @@
   "understudy_url": "https://understudy.live/apply/40610454?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9027",
+  "company_name": "Corsair",
+  "title": "FP&A Data Scientist Intern",
+  "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9027?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Milpitas, CA, United States"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797595200,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": false,
+  "source": {
+   "ats": "oracle",
+   "board": "edix.fa.us2.oraclecloud.com|CX_1",
+   "job_id": "9027"
+  },
+  "understudy_url": "https://understudy.live/apply/40610419?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9038",
+  "company_name": "Corsair",
+  "title": "E-commerce Data Analytics Intern",
+  "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Milpitas, CA, United States"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797595200,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": false,
+  "source": {
+   "ats": "oracle",
+   "board": "edix.fa.us2.oraclecloud.com|CX_1",
+   "job_id": "9038"
+  },
+  "understudy_url": "https://understudy.live/apply/40610423?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9042",
+  "company_name": "Corsair",
+  "title": "Jr. Front-End Developer Intern",
+  "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Milpitas, CA, United States"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797595200,
+  "date_updated": 1798025554,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": false,
+  "source": {
+   "ats": "oracle",
+   "board": "edix.fa.us2.oraclecloud.com|CX_1",
+   "job_id": "9042"
+  },
+  "understudy_url": "https://understudy.live/apply/40610428?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "oracle-edix.fa.us2.oraclecloud.com|cx_1-9064",
+  "company_name": "Corsair",
+  "title": "Site Reliability Engineering Intern",
+  "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9064?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Milpitas, CA, United States"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797595200,
+  "date_updated": 1798025554,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": false,
+  "source": {
+   "ats": "oracle",
+   "board": "edix.fa.us2.oraclecloud.com|CX_1",
+   "job_id": "9064"
+  },
+  "understudy_url": "https://understudy.live/apply/40610441?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "smartrecruiters-cityofnewyork-3743990017529746",
   "company_name": "City of New York",
   "title": "Electrical Engineering Intern",
@@ -8049,7 +8223,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797593630,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -8075,7 +8249,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797590415,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -8105,7 +8279,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797590415,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -8131,7 +8305,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797590415,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -8160,7 +8334,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797590415,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -8186,7 +8360,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797590415,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8214,7 +8388,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797590415,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -8245,7 +8419,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797590415,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -8275,7 +8449,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797590415,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -8301,7 +8475,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797590414,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -8332,7 +8506,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797590414,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -8361,7 +8535,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797589161,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8390,7 +8564,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797573600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8418,7 +8592,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797561752,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8446,7 +8620,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797561659,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8472,7 +8646,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797561536,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8500,7 +8674,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797561497,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8528,7 +8702,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797559575,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8556,7 +8730,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797559415,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -8582,7 +8756,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797557403,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8608,7 +8782,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797554736,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8634,7 +8808,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797553386,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -8663,7 +8837,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552045,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -8689,7 +8863,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8705,65 +8879,6 @@
    "job_id": "R101698-1"
   },
   "understudy_url": "https://understudy.live/apply/40800639?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-amfam|amfamgroupinterncareers-r39510-1",
-  "company_name": "American Family Insurance Group",
-  "title": "Enterprise Data Intern - Enablement, Service & Support",
-  "url": "https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39510-1?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Madison, WI"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797552000,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's",
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "amfam|AmFamGroupInternCareers",
-   "job_id": "R39510-1"
-  },
-  "understudy_url": "https://understudy.live/apply/40844864?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-learfield|learfield-r101680-1",
-  "company_name": "Learfield",
-  "title": "Partner Intelligence Intern",
-  "url": "https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Dallas, TX"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797552000,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "learfield|learfield",
-   "job_id": "R101680-1"
-  },
-  "understudy_url": "https://understudy.live/apply/40653831?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "workday-accenture|accenturecareers-r00382863",
@@ -8811,7 +8926,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8830,30 +8945,63 @@
   "understudy_url": "https://understudy.live/apply/40800649?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workable-evolv-technology-164e81e772",
-  "company_name": "Evolv Technology",
-  "title": "Front-End Software Engineering Intern (Summer 27')",
-  "url": "https://apply.workable.com/j/164E81E772?utm_source=understudy&ref=understudy-list",
+  "id": "workday-amfam|amfamgroupinterncareers-r39510-1",
+  "company_name": "American Family Insurance Group",
+  "title": "Enterprise Data Intern - Enablement, Service & Support",
+  "url": "https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39510-1?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Waltham, Massachusetts, United States"
+   "Madison, WI"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
-  "category": "swe",
+  "date_updated": 1798025554,
+  "category": "data",
   "terms": [
    "Unspecified"
   ],
-  "degrees": [],
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
   "sponsorship": "Other",
   "on_simplify": true,
   "source": {
-   "ats": "workable",
-   "board": "evolv-technology",
-   "job_id": "164E81E772"
+   "ats": "workday",
+   "board": "amfam|AmFamGroupInternCareers",
+   "job_id": "R39510-1"
   },
-  "understudy_url": "https://understudy.live/apply/40827189?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/40844864?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-learfield|learfield-r101680-1",
+  "company_name": "Learfield",
+  "title": "Partner Intelligence Intern",
+  "url": "https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Dallas, TX"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797552000,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "learfield|learfield",
+   "job_id": "R101680-1"
+  },
+  "understudy_url": "https://understudy.live/apply/40653831?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "workday-galderma|external-jr022286-1",
@@ -8866,7 +9014,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8885,32 +9033,30 @@
   "understudy_url": "https://understudy.live/apply/40800638?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-proofpoint|proofpointcareers-r15177-1",
-  "company_name": "Proofpoint",
-  "title": "Software Engineer Intern",
-  "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1?utm_source=understudy&ref=understudy-list",
+  "id": "workable-evolv-technology-164e81e772",
+  "company_name": "Evolv Technology",
+  "title": "Front-End Software Engineering Intern (Summer 27')",
+  "url": "https://apply.workable.com/j/164E81E772?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Sunnyvale, CA"
+   "Waltham, Massachusetts, United States"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
   ],
-  "degrees": [
-   "Bachelor's"
-  ],
+  "degrees": [],
   "sponsorship": "Other",
   "on_simplify": true,
   "source": {
-   "ats": "workday",
-   "board": "proofpoint|proofpointcareers",
-   "job_id": "R15177-1"
+   "ats": "workable",
+   "board": "evolv-technology",
+   "job_id": "164E81E772"
   },
-  "understudy_url": "https://understudy.live/apply/40872872?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/40827189?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "workday-millerknoll|millerknoll-jr110132-2",
@@ -8923,7 +9069,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8949,7 +9095,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8977,7 +9123,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -8995,30 +9141,32 @@
   "understudy_url": "https://understudy.live/apply/40653829?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-group1001wd|careers-0627-1",
-  "company_name": "Group1001wd",
-  "title": "Quantitative Analysis Intern",
-  "url": "https://group1001wd.wd5.myworkdayjobs.com/careers/job/Stamford-Connecticut/Quantitative-Analysis-Intern_R26_0627-1?utm_source=understudy&ref=understudy-list",
+  "id": "workday-micron|external-jr120703",
+  "company_name": "Micron Technology",
+  "title": "SSD Firmware Intern",
+  "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Stamford, Connecticut"
+   "San Jose, CA"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
-  "category": "quant",
+  "date_updated": 1798025554,
+  "category": "hardware",
   "terms": [
    "Unspecified"
   ],
-  "degrees": [],
+  "degrees": [
+   "Bachelor's"
+  ],
   "sponsorship": "Other",
   "on_simplify": true,
   "source": {
    "ats": "workday",
-   "board": "group1001wd|careers",
-   "job_id": "0627-1"
+   "board": "micron|External",
+   "job_id": "JR120703"
   },
-  "understudy_url": "https://understudy.live/apply/40800645?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/40788028?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "workday-biibhr|external-req24750",
@@ -9031,7 +9179,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9051,34 +9199,6 @@
   "understudy_url": "https://understudy.live/apply/40788027?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-micron|external-jr120703",
-  "company_name": "Micron Technology",
-  "title": "SSD Firmware Intern",
-  "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "San Jose, CA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797552000,
-  "date_updated": 1797985862,
-  "category": "hardware",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "micron|External",
-   "job_id": "JR120703"
-  },
-  "understudy_url": "https://understudy.live/apply/40788028?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-millerknoll|millerknoll-jr110189-1",
   "company_name": "Millerknoll",
   "title": "Product Data Intern",
@@ -9089,7 +9209,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9117,7 +9237,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9136,36 +9256,6 @@
   "understudy_url": "https://understudy.live/apply/40725559?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-salesforce|external_career_site-jr372808-1",
-  "company_name": "Salesforce",
-  "title": "Product & Program Management Intern",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "SF",
-   "NYC"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797552000,
-  "date_updated": 1797985862,
-  "category": "pm",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "salesforce|External_Career_Site",
-   "job_id": "JR372808-1"
-  },
-  "understudy_url": "https://understudy.live/apply/40872871?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-bnl|externa-jr102849",
   "company_name": "BNL",
   "title": "Student Assistant Intern - High-Frequency ASIC Design",
@@ -9176,7 +9266,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -9205,7 +9295,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9223,20 +9313,50 @@
   "understudy_url": "https://understudy.live/apply/40725561?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-elevancehealth|elv-et-jr208613",
-  "company_name": "Elevance Health",
-  "title": "Data Analytics Intern",
-  "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613?utm_source=understudy&ref=understudy-list",
+  "id": "workday-salesforce|external_career_site-jr372808-1",
+  "company_name": "Salesforce",
+  "title": "Product & Program Management Intern",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Indianapolis, IN"
+   "SF",
+   "NYC"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
-  "category": "data",
+  "date_updated": 1798025554,
+  "category": "pm",
   "terms": [
    "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "salesforce|External_Career_Site",
+   "job_id": "JR372808-1"
+  },
+  "understudy_url": "https://understudy.live/apply/40872871?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-elevancehealth|elv-et-jr208613",
+  "company_name": "Elevance Health",
+  "title": "Data Analytics Intern- Summer 2027",
+  "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "IN-INDIANAPOLIS, 220 VIRGINIA AVE"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797552000,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Summer 2027"
   ],
   "degrees": [],
   "sponsorship": "Other",
@@ -9265,7 +9385,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9293,7 +9413,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -9313,75 +9433,18 @@
   "understudy_url": "https://understudy.live/apply/40800636?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-moog|moog_external_career_site-r-26-22086",
-  "company_name": "MOOG",
-  "title": "Design Engineer Intern - Embedded Systems",
-  "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086?utm_source=understudy&ref=understudy-list",
+  "id": "workday-proofpoint|proofpointcareers-r15177-1",
+  "company_name": "Proofpoint",
+  "title": "Software Engineer Intern",
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Blacksburg, VA"
+   "Sunnyvale, CA"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
-  "category": "hardware",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "moog|moog_external_career_site",
-   "job_id": "R-26-22086"
-  },
-  "understudy_url": "https://understudy.live/apply/40800651?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-gaig|gaig_external-r10015",
-  "company_name": "Great American Insurance Company",
-  "title": "Technical Analyst Intern - Summer 2027",
-  "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Cincinnati, OH"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797552000,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Summer 2027"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "gaig|GAIG_External",
-   "job_id": "R10015"
-  },
-  "understudy_url": "https://understudy.live/apply/40844859?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-santander|santandercareers-req1642833",
-  "company_name": "Santander",
-  "title": "Data & Analytics Intern",
-  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Boston, MA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797552000,
-  "date_updated": 1797985862,
-  "category": "data",
+  "date_updated": 1798025554,
+  "category": "swe",
   "terms": [
    "Unspecified"
   ],
@@ -9392,10 +9455,10 @@
   "on_simplify": true,
   "source": {
    "ats": "workday",
-   "board": "santander|SantanderCareers",
-   "job_id": "Req1642833"
+   "board": "proofpoint|proofpointcareers",
+   "job_id": "R15177-1"
   },
-  "understudy_url": "https://understudy.live/apply/40872869?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/40872872?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "workday-shell|shellcareers-r216813",
@@ -9408,7 +9471,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9438,7 +9501,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -9466,7 +9529,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9495,7 +9558,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9514,6 +9577,35 @@
   "understudy_url": "https://understudy.live/apply/40800648?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-moog|moog_external_career_site-r-26-22086",
+  "company_name": "MOOG",
+  "title": "Design Engineer Intern - Embedded Systems",
+  "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Blacksburg, VA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797552000,
+  "date_updated": 1798025554,
+  "category": "hardware",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "moog|moog_external_career_site",
+   "job_id": "R-26-22086"
+  },
+  "understudy_url": "https://understudy.live/apply/40800651?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-tmnas|externalcareerstmnas-10001236",
   "company_name": "Tmnas",
   "title": "Software Engineer Intern - Application Development",
@@ -9524,7 +9616,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -9542,6 +9634,62 @@
   "understudy_url": "https://understudy.live/apply/40800654?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-gaig|gaig_external-r10015",
+  "company_name": "Great American Insurance Company",
+  "title": "Technical Analyst Intern - Summer 2027",
+  "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Cincinnati, OH"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797552000,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Summer 2027"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "gaig|GAIG_External",
+   "job_id": "R10015"
+  },
+  "understudy_url": "https://understudy.live/apply/40844859?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-santander|santandercareers-req1642833",
+  "company_name": "Santander",
+  "title": "Data & Analytics Intern",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Boston, MA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797552000,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "santander|SantanderCareers",
+   "job_id": "Req1642833"
+  },
+  "understudy_url": "https://understudy.live/apply/40872869?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "external--73ae11ee-ad0a-4b79-9c65-0026805a206c",
   "company_name": "Royal Bank of Canada",
   "title": "Wealth Management Summer Data Analyst Intern",
@@ -9552,7 +9700,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9578,7 +9726,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -9604,7 +9752,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -9634,7 +9782,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9662,7 +9810,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -9691,7 +9839,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9719,7 +9867,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -9747,7 +9895,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -9775,7 +9923,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797552000,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -9804,7 +9952,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797551841,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -9830,7 +9978,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797551841,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -9858,7 +10006,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797551748,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -9886,7 +10034,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797551231,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9915,7 +10063,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797550962,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -9943,7 +10091,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797547869,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -9972,7 +10120,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797544925,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10001,7 +10149,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797543579,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10027,7 +10175,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797542945,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -10053,7 +10201,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797542682,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10082,7 +10230,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797540143,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -10111,7 +10259,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797540114,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "quant",
   "terms": [
    "Summer 2027"
@@ -10141,7 +10289,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797538143,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10167,7 +10315,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797537445,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10196,7 +10344,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797536992,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10225,7 +10373,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797535613,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10253,7 +10401,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797534902,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10279,7 +10427,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797534587,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10307,7 +10455,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797532547,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10336,7 +10484,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797531787,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10362,7 +10510,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797531023,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -10391,7 +10539,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797530649,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10420,7 +10568,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797530524,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10446,7 +10594,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797529717,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -10475,7 +10623,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797527845,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10501,7 +10649,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797527780,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10530,7 +10678,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797527345,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10558,7 +10706,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797526956,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -10584,7 +10732,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797520965,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10612,7 +10760,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797520964,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10641,7 +10789,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797520316,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -10670,7 +10818,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797519878,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10698,7 +10846,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797517938,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10724,7 +10872,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797508800,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10753,7 +10901,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797508800,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -10779,7 +10927,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797508800,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -10805,7 +10953,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797508800,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10831,7 +10979,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797508800,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -10857,7 +11005,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797508800,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10883,7 +11031,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797508800,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10909,7 +11057,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797508800,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -10935,7 +11083,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797506589,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10963,7 +11111,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797504967,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -10989,7 +11137,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797502910,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -11017,7 +11165,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797476533,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11045,7 +11193,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797475966,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -11071,7 +11219,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797475880,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11099,7 +11247,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797475880,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11127,7 +11275,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797475878,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11155,7 +11303,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797475878,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11183,7 +11331,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797475878,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11211,7 +11359,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797475878,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11239,7 +11387,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797475876,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11267,7 +11415,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797473334,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -11295,7 +11443,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797473241,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11323,7 +11471,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797473240,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11342,7 +11490,7 @@
  },
  {
   "id": "ashby-antares-08f923d7-9989-4e4e-8e45-81dbfb95e483",
-  "company_name": "Antares",
+  "company_name": "Antares Nuclear",
   "title": "Systems Engineering Intern - Summer 2027",
   "url": "https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483?utm_source=understudy&ref=understudy-list",
   "locations": [
@@ -11351,7 +11499,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797469347,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -11361,10 +11509,10 @@
   "on_simplify": false,
   "source": {
    "ats": "ashby",
-   "board": "antares",
+   "board": "Antares",
    "job_id": "08f923d7-9989-4e4e-8e45-81dbfb95e483"
   },
-  "understudy_url": "https://understudy.live/apply/40157769?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/40156690?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "ashby-handshake-6741d7db-47e5-4ccf-835c-0abb2d03d774",
@@ -11377,7 +11525,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797468789,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11403,7 +11551,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797466045,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -11432,7 +11580,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465975,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11460,7 +11608,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465825,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11488,7 +11636,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465779,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11506,37 +11654,6 @@
   "understudy_url": ""
  },
  {
-  "id": "workday-jainglobal|externalsite-jr100684",
-  "company_name": "Jainglobal",
-  "title": "Commodities Quantitative Research Extern Intern",
-  "url": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "London, UK",
-   "Houston, TX"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797465600,
-  "date_updated": 1797985862,
-  "category": "quant",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's",
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "jainglobal|ExternalSite",
-   "job_id": "JR100684"
-  },
-  "understudy_url": "https://understudy.live/apply/40469619?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-vanderlande|careers-jr39106-1",
   "company_name": "Vanderlande",
   "title": "Controls Support Engineer Intern",
@@ -11547,7 +11664,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11575,7 +11692,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11594,6 +11711,37 @@
   "understudy_url": "https://understudy.live/apply/40514099?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-jainglobal|externalsite-jr100684",
+  "company_name": "Jainglobal",
+  "title": "Commodities Quantitative Research Extern Intern",
+  "url": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "London, UK",
+   "Houston, TX"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797465600,
+  "date_updated": 1798025554,
+  "category": "quant",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "jainglobal|ExternalSite",
+   "job_id": "JR100684"
+  },
+  "understudy_url": "https://understudy.live/apply/40469619?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-velco|velco-jr26-77",
   "company_name": "Velco",
   "title": "Intern - GIS",
@@ -11604,7 +11752,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11623,32 +11771,6 @@
   "understudy_url": "https://understudy.live/apply/40416074?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-oregonstate|osu_careers_site-jr0002266",
-  "company_name": "Oregon State University",
-  "title": "Student Linux Foundation Vendor Firmware Service Web Developer Intern - CASS Software Development Group",
-  "url": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-LVFS-Web-Developer----CASS-Software-Development-Group_JR0002266?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Corvallis, OR"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797465600,
-  "date_updated": 1797985862,
-  "category": "hardware",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "oregonstate|OSU_Careers_Site",
-   "job_id": "JR0002266"
-  },
-  "understudy_url": "https://understudy.live/apply/40380770?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-3m|search-r01175747",
   "company_name": "3M",
   "title": "MBA Product Management Intern - Transportation & Electronics Business Group, TEBG",
@@ -11659,7 +11781,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -11678,18 +11800,18 @@
   "understudy_url": "https://understudy.live/apply/40469621?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-kla|search-2643797-1",
-  "company_name": "KLA Corporation",
-  "title": "Product Development Engineer Intern",
-  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-intern_2643797-1?utm_source=understudy&ref=understudy-list",
+  "id": "workday-oregonstate|osu_careers_site-jr0002266",
+  "company_name": "Oregon State University",
+  "title": "Student Linux Foundation Vendor Firmware Service Web Developer Intern - CASS Software Development Group",
+  "url": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-LVFS-Web-Developer----CASS-Software-Development-Group_JR0002266?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Milpitas, CA"
+   "Corvallis, OR"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
-  "category": "swe",
+  "date_updated": 1798025554,
+  "category": "hardware",
   "terms": [
    "Unspecified"
   ],
@@ -11698,10 +11820,10 @@
   "on_simplify": true,
   "source": {
    "ats": "workday",
-   "board": "kla|search",
-   "job_id": "2643797-1"
+   "board": "oregonstate|OSU_Careers_Site",
+   "job_id": "JR0002266"
   },
-  "understudy_url": "https://understudy.live/apply/41822556?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/40380770?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "workday-motorolasolutions|careers-r68365",
@@ -11715,7 +11837,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11734,6 +11856,32 @@
   "understudy_url": "https://understudy.live/apply/40380766?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-kla|search-2643797-1",
+  "company_name": "KLA",
+  "title": "Product Development Engineer Intern",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-intern_2643797-1?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Milpitas, CA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797465600,
+  "date_updated": 1798025554,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "kla|Search",
+   "job_id": "2643797-1"
+  },
+  "understudy_url": "https://understudy.live/apply/40469622?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-global|globalpartnerscareers-r0032318",
   "company_name": "Global",
   "title": "Data Engineer Intern",
@@ -11744,7 +11892,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11773,7 +11921,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -11801,7 +11949,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11820,35 +11968,6 @@
   "understudy_url": "https://understudy.live/apply/40416073?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-hitachi|hitachi-r0156119",
-  "company_name": "Hitachi",
-  "title": "Robotics Intern",
-  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Novi, MI"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797465600,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "hitachi|hitachi",
-   "job_id": "R0156119"
-  },
-  "understudy_url": "https://understudy.live/apply/40514098?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-analogdevices|external-r267549-1",
   "company_name": "Analog Devices",
   "title": "RF Design Engineer Intern",
@@ -11859,7 +11978,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -11878,6 +11997,63 @@
   "understudy_url": "https://understudy.live/apply/40380767?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-hitachi|hitachi-r0156119",
+  "company_name": "Hitachi",
+  "title": "Robotics Intern",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Novi, MI"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797465600,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "hitachi|hitachi",
+   "job_id": "R0156119"
+  },
+  "understudy_url": "https://understudy.live/apply/40514098?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "eightfold-explore.jobs.netflix.net-790320171999",
+  "company_name": "Netflix",
+  "title": "Internet Measurement Research Intern - OpenConnect Edge & Traffic Control,  Summer 2027",
+  "url": "https://explore.jobs.netflix.net/careers/job/790320171999?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Los Gatos,California,United States of America"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797465600,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Summer 2027"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "eightfold",
+   "board": "explore.jobs.netflix.net",
+   "job_id": "790320171999"
+  },
+  "understudy_url": "https://understudy.live/apply/40468119?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-regalrexnord|careers-06650",
   "company_name": "Regalrexnord",
   "title": "Information Technology Co-op",
@@ -11888,7 +12064,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11909,7 +12085,7 @@
  {
   "id": "workday-lozier|lozier_careers-jr103420",
   "company_name": "Lozier",
-  "title": "Enterprise Analytics Intern",
+  "title": "Enterprise Analytics Intern (Summer 2027)",
   "url": "https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420?utm_source=understudy&ref=understudy-list",
   "locations": [
    "Omaha, NE"
@@ -11917,10 +12093,10 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
-   "Unspecified"
+   "Summer 2027"
   ],
   "degrees": [],
   "sponsorship": "Other",
@@ -11933,34 +12109,6 @@
   "understudy_url": "https://understudy.live/apply/40514097?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "eightfold-explore.jobs.netflix.net-790320171999",
-  "company_name": "Netflix",
-  "title": "Internet Measurement Research Intern - OpenConnect Edge & Traffic Control,  Summer 2027",
-  "url": "https://explore.jobs.netflix.net/careers/job/790320171999?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Los Gatos,California,United States of America"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797465600,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Summer 2027"
-  ],
-  "degrees": [
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "eightfold",
-   "board": "explore.jobs.netflix.net",
-   "job_id": "790320171999"
-  },
-  "understudy_url": "https://understudy.live/apply/40468119?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "external--c95b3149-7f49-44fc-995a-5563b09ade60",
   "company_name": "G-Research",
   "title": "Architecture and Innovation Software Engineer Intern",
@@ -11971,7 +12119,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11999,7 +12147,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -12025,7 +12173,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -12055,7 +12203,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -12081,7 +12229,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12110,7 +12258,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12139,7 +12287,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12168,7 +12316,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12197,7 +12345,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797465600,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12226,7 +12374,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797464168,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -12252,7 +12400,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797463673,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12278,7 +12426,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797463672,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12304,7 +12452,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797463610,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -12332,7 +12480,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797463380,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12358,7 +12506,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797462108,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -12384,7 +12532,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797462083,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12413,7 +12561,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797460860,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -12439,7 +12587,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797459725,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12465,7 +12613,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797458467,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -12491,7 +12639,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797457951,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -12517,7 +12665,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797457657,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -12543,7 +12691,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797457328,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -12569,7 +12717,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797457128,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12587,6 +12735,34 @@
   "understudy_url": "https://understudy.live/apply/40064214?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "external--33a5759f-4527-4fff-87cf-23875e1f3df5",
+  "company_name": "Schneider Electric",
+  "title": "Software Engineer Intern",
+  "url": "https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us&utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Irvine, CA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797456240,
+  "date_updated": 1798025554,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "33a5759f-4527-4fff-87cf-23875e1f3df5"
+  },
+  "understudy_url": ""
+ },
+ {
   "id": "greenhouse-andurilindustries-5275839007",
   "company_name": "Anduril Industries",
   "title": "2027 Software Engineer Intern - Connected Warfare",
@@ -12597,7 +12773,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797455768,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -12626,7 +12802,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797455768,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -12655,7 +12831,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797455761,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -12681,7 +12857,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797455342,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -12707,7 +12883,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797454517,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -12733,7 +12909,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797453863,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -12752,6 +12928,35 @@
   "understudy_url": "https://understudy.live/apply/40042419?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "external--061e91a2-19f4-4bba-9b9c-3d9e41f5d9b8",
+  "company_name": "Schneider Electric",
+  "title": "AI/ML Engineer PhD Intern",
+  "url": "https://se.jibeapply.com/jobs/159201?icims=1&lang=en-us&utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Irvine, CA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797453360,
+  "date_updated": 1798025554,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "061e91a2-19f4-4bba-9b9c-3d9e41f5d9b8"
+  },
+  "understudy_url": ""
+ },
+ {
   "id": "jibe-careers.kimley-horn.com-32670",
   "company_name": "Kimley-Horn",
   "title": "Electrical Engineering Intern",
@@ -12762,7 +12967,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797453300,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -12788,7 +12993,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797453240,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -12814,7 +13019,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797452921,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12843,7 +13048,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797451409,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12872,7 +13077,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797451035,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12901,7 +13106,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797450981,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12920,35 +13125,6 @@
   "understudy_url": "https://understudy.live/apply/40065673?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "external--f73c85c4-ae49-4e55-92aa-1e7465fd69b2",
-  "company_name": "SAAZ Micro",
-  "title": "Engineer Intern",
-  "url": "https://saaz.bamboohr.com/careers/56/?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Camarillo, CA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797450619,
-  "date_updated": 1797985862,
-  "category": "hardware",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "external",
-   "board": "",
-   "job_id": "f73c85c4-ae49-4e55-92aa-1e7465fd69b2"
-  },
-  "understudy_url": ""
- },
- {
   "id": "external--a3f39c0a-5346-4293-aad6-46493b609ac7",
   "company_name": "Microsoft",
   "title": "Research Intern - Multiple Teams",
@@ -12959,7 +13135,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797450188,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12987,7 +13163,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797450188,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13017,7 +13193,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797450185,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13045,7 +13221,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797449946,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13074,7 +13250,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797449436,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -13103,7 +13279,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797449009,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -13131,7 +13307,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797448744,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13157,7 +13333,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797448611,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -13186,7 +13362,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797448445,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13212,7 +13388,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797448444,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -13241,7 +13417,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797445916,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -13267,7 +13443,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797442353,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -13293,7 +13469,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797441391,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -13322,7 +13498,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797438420,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -13348,7 +13524,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797438114,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13376,7 +13552,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797438106,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13395,34 +13571,6 @@
   "understudy_url": "https://understudy.live/apply/39906744?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "external--452ac267-74ff-4744-b436-9697adac9e2b",
-  "company_name": "Arthrex",
-  "title": "3D Application Developer Intern",
-  "url": "https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors&utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Naples, FL"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797437253,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "external",
-   "board": "",
-   "job_id": "452ac267-74ff-4744-b436-9697adac9e2b"
-  },
-  "understudy_url": ""
- },
- {
   "id": "external--b6a1f705-066b-4489-b5be-15187fbb014b",
   "company_name": "Cantor Fitzgerald",
   "title": "UK Technology Intern - FMX",
@@ -13433,7 +13581,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797436132,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -13462,7 +13610,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797435149,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13490,7 +13638,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797434951,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -13516,7 +13664,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797432300,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -13542,7 +13690,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797431220,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -13558,32 +13706,6 @@
   "understudy_url": "https://understudy.live/apply/39841522?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "oracle-fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-42888",
-  "company_name": "Nokia",
-  "title": "Photonics and Optics International Co-Op",
-  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42888?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797422400,
-  "date_updated": 1797985862,
-  "category": "hardware",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "oracle",
-   "board": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
-   "job_id": "42888"
-  },
-  "understudy_url": "https://understudy.live/apply/39868436?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "oracle-emit.fa.ca3.oraclecloud.com|cx_2001-97688",
   "company_name": "WSP",
   "title": "Electrical Engineering Intern - Winter / Spring 2027",
@@ -13594,7 +13716,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797422400,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -13610,32 +13732,6 @@
   "understudy_url": "https://understudy.live/apply/39930020?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "oracle-fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-42889",
-  "company_name": "Nokia",
-  "title": "Photonics and Optics Co-Op",
-  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42889?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797422400,
-  "date_updated": 1797985862,
-  "category": "hardware",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "oracle",
-   "board": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
-   "job_id": "42889"
-  },
-  "understudy_url": "https://understudy.live/apply/39868437?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "oracle-hdde.fa.us2.oraclecloud.com|cx-4662",
   "company_name": "Rheem",
   "title": "IT End User Services Intern",
@@ -13646,7 +13742,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797422400,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -13662,6 +13758,32 @@
   "understudy_url": "https://understudy.live/apply/40032483?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "oracle-fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-42889",
+  "company_name": "Nokia",
+  "title": "Photonics and Optics Co-Op",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42889?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "United States"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797422400,
+  "date_updated": 1798025554,
+  "category": "hardware",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": false,
+  "source": {
+   "ats": "oracle",
+   "board": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
+   "job_id": "42889"
+  },
+  "understudy_url": "https://understudy.live/apply/39868437?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "oracle-fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-42732",
   "company_name": "Nokia",
   "title": "Bell Labs Machine Learning & AI Intern",
@@ -13672,7 +13794,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797422400,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13698,7 +13820,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797422400,
-  "date_updated": 1797985862,
+  "date_updated": 1798025554,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -13714,436 +13836,29 @@
   "understudy_url": "https://understudy.live/apply/40055134?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "icims-careers-peraton.icims.com-170088",
-  "company_name": "Peraton",
-  "title": "Summer 2027 Business Information Technology Intern",
-  "url": "https://careers-peraton.icims.com/jobs/170088/summer-2027-business-information-technology-intern/job?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Reston, VA, US"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797420420,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Summer 2027"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "icims",
-   "board": "careers-peraton.icims.com",
-   "job_id": "170088"
-  },
-  "understudy_url": "https://understudy.live/apply/39878319?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "icims-careers-gdms.icims.com-75676",
-  "company_name": "General Dynamics Mission Systems",
-  "title": "Electrical Engineer – Entry Level - Intern Conversion",
-  "url": "https://careers-gdms.icims.com/jobs/75676/electrical-engineer-%e2%80%93-entry-level---intern-conversion/job?utm_source=understudy&ref=understudy-list",
-  "locations": [],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797419700,
-  "date_updated": 1797985862,
-  "category": "hardware",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "icims",
-   "board": "careers-gdms.icims.com",
-   "job_id": "75676"
-  },
-  "understudy_url": "https://understudy.live/apply/40045636?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "external--ba4f832a-682d-460b-ae2a-26f783f1d630",
+  "id": "oracle-fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-42888",
   "company_name": "Nokia",
-  "title": "Summer Research Intern",
-  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42875?utm_source=understudy&ref=understudy-list",
+  "title": "Photonics and Optics International Co-Op",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42888?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "United Kingdom"
+   "United States"
   ],
   "active": true,
   "is_visible": true,
-  "date_posted": 1797415489,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "external",
-   "board": "",
-   "job_id": "ba4f832a-682d-460b-ae2a-26f783f1d630"
-  },
-  "understudy_url": ""
- },
- {
-  "id": "eightfold-lockheedmartin-996477783255",
-  "company_name": "Lockheed Martin",
-  "title": "Software Engineer Intern - Summer 2027",
-  "url": "https://lockheedmartin.eightfold.ai/careers/job/996477783255?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Huntsville, AL, US"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797400800,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Summer 2027"
-  ],
-  "degrees": [],
-  "sponsorship": "U.S. Citizenship is Required",
-  "on_simplify": false,
-  "source": {
-   "ats": "eightfold",
-   "board": "lockheedmartin",
-   "job_id": "996477783255"
-  },
-  "understudy_url": "https://understudy.live/apply/39733724?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "jibe-se.jibeapply.com-149665",
-  "company_name": "Schneider Electric",
-  "title": "Software Engineer Intern",
-  "url": "https://se.jibeapply.com/jobs/149665?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Lake Forest, California"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797397200,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "jibe",
-   "board": "se.jibeapply.com",
-   "job_id": "149665"
-  },
-  "understudy_url": "https://understudy.live/apply/40145915?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "jibe-se.jibeapply.com-159201",
-  "company_name": "Schneider Electric",
-  "title": "AI/ML Engineer PhD Intern",
-  "url": "https://se.jibeapply.com/jobs/159201?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Lake Forest, California"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797397200,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "jibe",
-   "board": "se.jibeapply.com",
-   "job_id": "159201"
-  },
-  "understudy_url": "https://understudy.live/apply/40145921?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "ashby-hud-5e86e5e2-6b0a-41fd-b186-631b267a9cb6",
-  "company_name": "HUD",
-  "title": "Research Engineer Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "San Francisco",
-   "Singapore",
-   "Remote"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797393392,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Summer 2027"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "ashby",
-   "board": "hud",
-   "job_id": "5e86e5e2-6b0a-41fd-b186-631b267a9cb6"
-  },
-  "understudy_url": "https://understudy.live/apply/39696018?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "ashby-atp-9d0929eb-6944-4cbb-8d6e-db3ff6009c03",
-  "company_name": "AT Process Technologies",
-  "title": "Electrical Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/atp/9d0929eb-6944-4cbb-8d6e-db3ff6009c03?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Waltham, MA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797392814,
-  "date_updated": 1797985862,
+  "date_posted": 1797422400,
+  "date_updated": 1798025554,
   "category": "hardware",
   "terms": [
    "Unspecified"
   ],
   "degrees": [],
-  "sponsorship": "U.S. Citizenship is Required",
-  "on_simplify": false,
-  "source": {
-   "ats": "ashby",
-   "board": "atp",
-   "job_id": "9d0929eb-6944-4cbb-8d6e-db3ff6009c03"
-  },
-  "understudy_url": "https://understudy.live/apply/39713685?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "ashby-atp-8281d6fa-b4f9-4f43-82b3-0fc551571a04",
-  "company_name": "AT Process Technologies",
-  "title": "Automation & Controls Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/atp/8281d6fa-b4f9-4f43-82b3-0fc551571a04?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Waltham, MA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797389880,
-  "date_updated": 1797985862,
-  "category": "hardware",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "U.S. Citizenship is Required",
-  "on_simplify": false,
-  "source": {
-   "ats": "ashby",
-   "board": "atp",
-   "job_id": "8281d6fa-b4f9-4f43-82b3-0fc551571a04"
-  },
-  "understudy_url": "https://understudy.live/apply/39713686?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "smartrecruiters-abbvie-3743990017473736",
-  "company_name": "AbbVie",
-  "title": "2027 Bioinformatics Intern - Spatial Transcriptomics & LLM-based Spatial-Analysis (PhD)",
-  "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017473736?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "South San Francisco, CA, United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797388127,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Summer 2027"
-  ],
-  "degrees": [
-   "Master's",
-   "PhD"
-  ],
   "sponsorship": "Other",
   "on_simplify": false,
   "source": {
-   "ats": "smartrecruiters",
-   "board": "AbbVie",
-   "job_id": "3743990017473736"
+   "ats": "oracle",
+   "board": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
+   "job_id": "42888"
   },
-  "understudy_url": "https://understudy.live/apply/39682906?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "greenhouse-ambiqmicroinc-4469618009",
-  "company_name": "Ambiq Micro, Inc.",
-  "title": "Validation Summer Intern",
-  "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Austin, Texas, United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797383625,
-  "date_updated": 1797985862,
-  "category": "hardware",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "greenhouse",
-   "board": "ambiqmicroinc",
-   "job_id": "4469618009"
-  },
-  "understudy_url": "https://understudy.live/apply/39696348?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "greenhouse-lucidmotors-5290760007",
-  "company_name": "Lucid Motors",
-  "title": "Intern, IT Applications Engineering, Summer 2027",
-  "url": "https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007&utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Newark, CA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797383290,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Summer 2027"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "greenhouse",
-   "board": "lucidmotors",
-   "job_id": "5290760007"
-  },
-  "understudy_url": "https://understudy.live/apply/39651862?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "ashby-cobot-4ebb8088-8efe-4944-b8fd-08747ef7db27",
-  "company_name": "Cobot",
-  "title": "AI Research Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Seattle"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797381833,
-  "date_updated": 1797985862,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's",
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "ashby",
-   "board": "cobot",
-   "job_id": "4ebb8088-8efe-4944-b8fd-08747ef7db27"
-  },
-  "understudy_url": "https://understudy.live/apply/39651796?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "ashby-cobot-413b33ca-8093-484e-9fc7-a434ed1e2686",
-  "company_name": "Cobot",
-  "title": "SWE Intern, Agentic Robotics - Rising Senior",
-  "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Santa Clara"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797381648,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "ashby",
-   "board": "cobot",
-   "job_id": "413b33ca-8093-484e-9fc7-a434ed1e2686"
-  },
-  "understudy_url": "https://understudy.live/apply/39651801?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "ashby-cobot-bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0",
-  "company_name": "Cobot",
-  "title": "SWE Intern, Autonomy - Rising Senior",
-  "url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Santa Clara"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797381331,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "ashby",
-   "board": "cobot",
-   "job_id": "bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0"
-  },
-  "understudy_url": "https://understudy.live/apply/39651804?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "ashby-cobot-bd9e3402-4d7f-48ad-8ce8-febb81364b56",
-  "company_name": "Cobot",
-  "title": "SWE Intern, Autonomy - Rising Freshmen, Sophomores & Juniors",
-  "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Santa Clara"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797381128,
-  "date_updated": 1797985862,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "ashby",
-   "board": "cobot",
-   "job_id": "bd9e3402-4d7f-48ad-8ce8-febb81364b56"
-  },
-  "understudy_url": "https://understudy.live/apply/39651798?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/39868436?utm_source=ghlist&utm_medium=row"
  }
 ]
