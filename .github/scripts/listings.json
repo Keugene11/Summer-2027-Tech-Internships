@@ -1,5 +1,115 @@
 [
  {
+  "id": "external--500b12c8-fe59-46ee-977d-30dfd503eca2",
+  "company_name": "Advanced Assembly Products",
+  "title": "AI & Automation Engineer Intern",
+  "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812&utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Van Buren Twp, MI"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798326617,
+  "date_updated": 1798328538,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "500b12c8-fe59-46ee-977d-30dfd503eca2"
+  },
+  "understudy_url": ""
+ },
+ {
+  "id": "external--cf99ce21-0d24-44ad-bd85-406293e20cb7",
+  "company_name": "Fishbeck",
+  "title": "Data Science and AI/Machine Learning Intern",
+  "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421&utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Grand Rapids, MI"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798326512,
+  "date_updated": 1798328538,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "cf99ce21-0d24-44ad-bd85-406293e20cb7"
+  },
+  "understudy_url": ""
+ },
+ {
+  "id": "external--b1447d03-7248-46d8-9f14-3ce27ed6b2b3",
+  "company_name": "Brewer Science",
+  "title": "Electro-Mechanical Systems Intern",
+  "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7887a8a1f5f44e01a20a292d4d3a91&utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Strafford, MO"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798326202,
+  "date_updated": 1798328538,
+  "category": "hardware",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "b1447d03-7248-46d8-9f14-3ce27ed6b2b3"
+  },
+  "understudy_url": ""
+ },
+ {
+  "id": "external--613d0532-c5f6-4fa1-af77-73046057821e",
+  "company_name": "American Society of Anesthesiologists",
+  "title": "Quality Summer Intern - Product Management",
+  "url": "https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf&utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Schaumburg, IL"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798315892,
+  "date_updated": 1798328538,
+  "category": "pm",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "613d0532-c5f6-4fa1-af77-73046057821e"
+  },
+  "understudy_url": ""
+ },
+ {
   "id": "external--dadcc7b3-efa4-4997-aaae-42f7520a4071",
   "company_name": "MonoSol",
   "title": "Application Development Intern",
@@ -10,7 +120,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798314322,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -38,7 +148,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798312891,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -66,7 +176,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798312890,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -92,7 +202,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798312889,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -118,7 +228,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301805,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -147,7 +257,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301784,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -176,7 +286,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301782,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -205,7 +315,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301781,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -234,7 +344,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301780,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -260,7 +370,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301780,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -289,7 +399,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301779,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -318,7 +428,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301779,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -347,7 +457,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301779,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -376,7 +486,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301777,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -405,7 +515,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301776,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -435,7 +545,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301775,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -461,7 +571,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301775,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -487,7 +597,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301775,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -515,7 +625,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301775,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -541,7 +651,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301775,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -569,7 +679,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301661,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -598,7 +708,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301659,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -626,7 +736,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301520,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -654,7 +764,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301012,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -680,7 +790,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301004,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -706,7 +816,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300939,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -735,7 +845,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300905,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -763,7 +873,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300606,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -791,7 +901,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -819,7 +929,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300599,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -848,7 +958,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300566,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -876,7 +986,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300403,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -902,7 +1012,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300402,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -928,7 +1038,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300215,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -954,7 +1064,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300215,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -982,7 +1092,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300150,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1008,7 +1118,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300147,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1036,7 +1146,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300147,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1064,7 +1174,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300063,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1092,7 +1202,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300005,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1120,7 +1230,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300003,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1148,7 +1258,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300002,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1174,7 +1284,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300002,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1202,7 +1312,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798299686,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -1230,7 +1340,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798299354,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -1256,7 +1366,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798299013,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -1284,7 +1394,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298945,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1312,7 +1422,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298920,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1340,7 +1450,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298919,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -1369,7 +1479,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298916,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1398,7 +1508,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298559,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1427,7 +1537,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298558,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -1456,7 +1566,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298488,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -1484,7 +1594,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298449,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -1512,7 +1622,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298265,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1540,7 +1650,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298265,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1566,7 +1676,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1592,7 +1702,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1620,7 +1730,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1648,7 +1758,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1674,7 +1784,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1702,7 +1812,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1730,7 +1840,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1756,7 +1866,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1782,7 +1892,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1810,7 +1920,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1836,7 +1946,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1864,7 +1974,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1890,7 +2000,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1918,7 +2028,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1946,7 +2056,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -1974,7 +2084,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2002,7 +2112,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2028,7 +2138,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2054,7 +2164,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298263,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2082,7 +2192,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298263,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2110,7 +2220,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298263,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2138,7 +2248,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298263,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2166,7 +2276,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298263,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2194,7 +2304,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298263,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2222,7 +2332,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298263,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2250,7 +2360,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298263,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2278,7 +2388,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298263,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2306,7 +2416,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298263,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2332,7 +2442,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298263,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2358,7 +2468,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298263,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2386,7 +2496,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298174,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2414,7 +2524,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798297880,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -2442,7 +2552,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798297748,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -2470,7 +2580,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798297748,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2498,7 +2608,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798297611,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2524,7 +2634,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798297604,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -2551,7 +2661,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798297486,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2577,7 +2687,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284923,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2605,7 +2715,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284923,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2631,7 +2741,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284917,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -2659,7 +2769,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284904,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -2685,7 +2795,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284899,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2713,7 +2823,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284896,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2742,7 +2852,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284873,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -2768,7 +2878,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284873,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2794,7 +2904,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284873,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2824,7 +2934,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284824,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2852,7 +2962,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284806,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -2878,7 +2988,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284806,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -2904,7 +3014,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284805,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -2932,7 +3042,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284804,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -2958,7 +3068,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284802,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -2984,7 +3094,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284801,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -3010,7 +3120,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284801,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -3038,7 +3148,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284680,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3066,7 +3176,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284623,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -3095,7 +3205,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284596,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3123,7 +3233,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284593,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3149,7 +3259,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284482,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -3175,7 +3285,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284398,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -3203,7 +3313,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284388,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -3231,7 +3341,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284311,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -3257,7 +3367,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284305,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3285,7 +3395,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284305,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3313,7 +3423,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284304,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3341,7 +3451,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284304,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3369,7 +3479,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284304,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3398,7 +3508,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284304,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3427,7 +3537,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284139,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3456,7 +3566,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284139,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3485,7 +3595,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284138,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3513,7 +3623,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284138,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3543,7 +3653,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284138,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3572,7 +3682,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284138,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3602,7 +3712,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284138,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3630,7 +3740,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284138,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3659,7 +3769,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284138,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3687,7 +3797,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284138,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3716,7 +3826,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284138,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3745,7 +3855,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284138,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3773,7 +3883,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284138,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3802,7 +3912,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284138,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3831,7 +3941,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284138,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -3860,7 +3970,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284138,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3888,7 +3998,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284137,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3914,7 +4024,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284136,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3942,7 +4052,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284136,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3968,7 +4078,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284136,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -3997,7 +4107,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798283488,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4023,7 +4133,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798283447,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -4049,7 +4159,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798283290,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4077,7 +4187,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798283057,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4105,7 +4215,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282968,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4133,7 +4243,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282967,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4161,7 +4271,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282959,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -4189,7 +4299,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282950,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4217,7 +4327,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282859,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4245,7 +4355,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282859,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4273,7 +4383,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282859,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4302,7 +4412,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282859,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4330,7 +4440,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282455,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4359,7 +4469,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282423,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4388,7 +4498,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282423,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4418,7 +4528,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282422,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4446,7 +4556,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282401,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4472,7 +4582,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282398,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4498,7 +4608,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282397,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4527,7 +4637,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282397,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4553,7 +4663,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282311,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4581,7 +4691,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282310,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4609,7 +4719,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282289,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -4637,7 +4747,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281977,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -4666,7 +4776,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281850,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4694,7 +4804,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281766,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4723,7 +4833,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281762,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4752,7 +4862,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281761,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4781,7 +4891,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281760,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -4810,7 +4920,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281759,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4839,7 +4949,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281759,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4868,7 +4978,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281758,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4897,7 +5007,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281758,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4926,7 +5036,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281575,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4955,7 +5065,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281575,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -4984,7 +5094,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281574,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5012,7 +5122,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281574,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5040,7 +5150,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281562,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5066,7 +5176,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281545,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5094,7 +5204,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281544,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5122,7 +5232,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281544,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5150,7 +5260,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281544,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5178,7 +5288,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281544,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5206,7 +5316,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281543,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5234,7 +5344,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281543,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5262,7 +5372,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281542,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5290,7 +5400,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281542,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5318,7 +5428,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281542,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5346,7 +5456,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281541,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5374,7 +5484,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281541,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5402,7 +5512,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281448,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5430,7 +5540,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281393,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5459,7 +5569,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281364,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5487,7 +5597,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281278,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5513,7 +5623,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281253,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5543,7 +5653,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281251,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5572,7 +5682,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281248,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5601,7 +5711,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281127,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5629,7 +5739,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281042,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5659,7 +5769,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281008,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5687,7 +5797,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280981,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5715,7 +5825,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280890,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5743,7 +5853,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280841,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5772,7 +5882,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280841,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -5800,7 +5910,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280609,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5826,7 +5936,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280609,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5855,7 +5965,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280609,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -5884,7 +5994,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280608,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -5914,7 +6024,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280608,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -5944,7 +6054,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280608,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -5973,7 +6083,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280608,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6001,7 +6111,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280608,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -6029,7 +6139,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280607,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -6055,7 +6165,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280607,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6081,7 +6191,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280607,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6111,7 +6221,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280607,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6137,7 +6247,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280607,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6167,7 +6277,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280607,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6193,7 +6303,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280607,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6223,7 +6333,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280606,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6253,7 +6363,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280606,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6283,7 +6393,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280606,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6313,7 +6423,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280606,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6342,7 +6452,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280606,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6372,7 +6482,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280606,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6401,7 +6511,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280606,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6427,7 +6537,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280605,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6455,7 +6565,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280605,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -6481,7 +6591,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280439,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -6507,7 +6617,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280418,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6533,7 +6643,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280415,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6559,7 +6669,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280315,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6585,7 +6695,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280210,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6613,7 +6723,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280171,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -6642,7 +6752,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280088,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6670,7 +6780,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798279991,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -6696,7 +6806,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798279990,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -6722,7 +6832,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798279990,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6748,7 +6858,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798279982,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -6774,7 +6884,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798279904,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6803,7 +6913,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798279904,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -6831,7 +6941,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798279903,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6860,7 +6970,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798279901,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -6889,7 +6999,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798279900,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6917,7 +7027,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798254038,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6943,7 +7053,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798241962,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6973,7 +7083,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798240075,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -6999,7 +7109,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798231009,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7027,7 +7137,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798231005,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7055,7 +7165,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229784,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -7084,7 +7194,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229482,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7113,7 +7223,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229482,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7141,7 +7251,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229482,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7169,7 +7279,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229481,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7195,7 +7305,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229477,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7225,7 +7335,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229472,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7253,7 +7363,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229453,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -7283,7 +7393,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229438,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7309,7 +7419,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229052,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7338,7 +7448,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229046,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7367,7 +7477,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229045,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7393,7 +7503,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228873,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7422,7 +7532,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228870,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7451,7 +7561,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228870,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7480,7 +7590,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228768,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7506,7 +7616,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228768,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7534,7 +7644,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228529,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7563,7 +7673,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228522,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -7592,7 +7702,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228521,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7618,7 +7728,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228502,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -7647,7 +7757,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228340,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7677,7 +7787,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228338,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7706,7 +7816,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228335,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7734,7 +7844,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228278,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7762,7 +7872,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228254,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7790,7 +7900,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228034,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7816,7 +7926,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228033,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7845,7 +7955,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227971,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7871,7 +7981,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227969,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7899,7 +8009,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227968,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7929,7 +8039,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227966,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -7958,7 +8068,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227757,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -7987,7 +8097,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227757,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -8013,7 +8123,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227757,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -8041,7 +8151,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227741,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -8069,7 +8179,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227740,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -8097,7 +8207,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227549,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8126,7 +8236,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227547,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -8154,7 +8264,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227536,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8180,7 +8290,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227534,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8208,7 +8318,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227532,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8236,7 +8346,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227531,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8265,7 +8375,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227530,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8294,7 +8404,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227528,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8323,7 +8433,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227528,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8351,7 +8461,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227454,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8377,7 +8487,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227257,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8405,7 +8515,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227189,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8433,7 +8543,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227165,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8459,7 +8569,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227165,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -8487,7 +8597,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798226551,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8516,7 +8626,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798226550,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8545,7 +8655,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798226549,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -8574,7 +8684,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798226548,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -8603,7 +8713,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798226535,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8632,7 +8742,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798225998,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8661,7 +8771,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798219808,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8687,7 +8797,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798219808,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8713,7 +8823,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798216431,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8741,7 +8851,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798215219,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8770,7 +8880,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798214998,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8800,7 +8910,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798214998,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -8826,7 +8936,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798214874,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8856,7 +8966,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798214821,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8885,7 +8995,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798214374,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8913,7 +9023,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798214374,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8943,7 +9053,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798214124,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -8972,7 +9082,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798214124,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -9001,7 +9111,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213881,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -9027,7 +9137,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213757,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -9053,7 +9163,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213754,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9079,7 +9189,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213622,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -9107,7 +9217,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213621,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9133,7 +9243,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213620,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -9162,7 +9272,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213480,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9190,7 +9300,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213480,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -9218,7 +9328,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213389,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9246,7 +9356,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213387,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -9274,7 +9384,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213386,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9300,7 +9410,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213386,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9330,7 +9440,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213385,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9360,7 +9470,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213382,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9389,7 +9499,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213381,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -9419,7 +9529,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213381,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9448,7 +9558,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213378,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -9476,7 +9586,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213375,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -9505,7 +9615,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213373,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -9531,7 +9641,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213370,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9559,7 +9669,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213369,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -9588,7 +9698,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213369,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -9618,7 +9728,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213366,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9646,7 +9756,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213365,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -9672,7 +9782,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213364,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9698,7 +9808,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213363,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -9727,7 +9837,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213361,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -9757,7 +9867,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213360,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -9787,7 +9897,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213357,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -9818,7 +9928,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213353,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9844,7 +9954,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213351,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -9875,7 +9985,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213350,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9904,7 +10014,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213345,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -9930,7 +10040,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213342,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -9956,7 +10066,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213341,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -9984,7 +10094,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213338,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10011,7 +10121,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213332,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -10040,7 +10150,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213332,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10068,7 +10178,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213331,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10097,7 +10207,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213329,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -10123,7 +10233,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213328,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10152,7 +10262,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213327,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10180,7 +10290,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213321,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10208,7 +10318,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213319,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10237,7 +10347,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213314,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10263,7 +10373,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213310,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -10291,7 +10401,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213310,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10317,7 +10427,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213309,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10343,7 +10453,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213309,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10372,7 +10482,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213304,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -10401,7 +10511,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213304,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -10430,7 +10540,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213297,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10456,7 +10566,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213296,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10485,7 +10595,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213278,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10515,7 +10625,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213270,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10544,7 +10654,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213261,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -10572,7 +10682,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213259,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10601,7 +10711,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213259,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10629,7 +10739,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213258,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -10659,7 +10769,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213214,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10688,7 +10798,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213207,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10714,7 +10824,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213201,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10740,7 +10850,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798212995,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10768,7 +10878,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798212994,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10796,7 +10906,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798212967,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -10825,7 +10935,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798212835,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10854,7 +10964,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798212835,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10880,7 +10990,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798212583,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -10910,7 +11020,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798212582,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -10938,7 +11048,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798212582,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10966,7 +11076,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798212582,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -10992,7 +11102,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211884,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11021,7 +11131,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211884,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11047,7 +11157,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211884,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11076,7 +11186,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211883,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11104,7 +11214,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211882,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -11133,7 +11243,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211882,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -11162,7 +11272,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211608,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11191,7 +11301,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211455,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -11220,7 +11330,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211449,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11248,7 +11358,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211448,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -11276,7 +11386,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211087,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11305,7 +11415,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211052,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11331,7 +11441,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211051,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11357,7 +11467,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211051,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -11383,7 +11493,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798209953,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -11411,7 +11521,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798198423,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11437,7 +11547,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798197597,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11465,7 +11575,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798197469,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11491,7 +11601,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798197389,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11520,7 +11630,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798197388,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -11549,7 +11659,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798196309,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11578,7 +11688,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798196223,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11607,7 +11717,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798193743,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11635,7 +11745,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798168256,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11663,7 +11773,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798167748,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11691,7 +11801,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798165805,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11720,7 +11830,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798164248,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11746,7 +11856,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798155497,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -11772,7 +11882,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798155359,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -11798,7 +11908,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798142242,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11824,7 +11934,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798141554,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11853,7 +11963,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798139304,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11883,7 +11993,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798134020,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -11913,7 +12023,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798127605,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11941,7 +12051,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798126276,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -11971,7 +12081,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798125681,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -11999,7 +12109,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798125681,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12027,7 +12137,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798113600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Summer 2027"
@@ -12053,7 +12163,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798113600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -12079,7 +12189,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798113600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -12105,7 +12215,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798078118,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -12133,7 +12243,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798078118,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12161,7 +12271,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798072445,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12187,7 +12297,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798071190,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -12216,7 +12326,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798070400,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12246,7 +12356,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798070400,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12275,7 +12385,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798070400,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12304,7 +12414,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798070400,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12330,7 +12440,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798070400,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12360,7 +12470,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798070400,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -12386,7 +12496,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798070400,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -12415,7 +12525,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798070400,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12445,7 +12555,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798070400,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12473,7 +12583,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798070400,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12502,7 +12612,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798070400,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -12528,7 +12638,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798069950,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12556,7 +12666,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798069950,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12584,7 +12694,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798069475,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12612,7 +12722,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798069224,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -12638,7 +12748,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798068909,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -12666,7 +12776,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798068888,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12694,7 +12804,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798067843,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12724,7 +12834,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798067158,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12750,7 +12860,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798063443,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -12776,7 +12886,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798061873,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12805,7 +12915,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798061336,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12831,7 +12941,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798061334,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12859,7 +12969,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798061212,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12887,7 +12997,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798060095,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12913,7 +13023,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798059883,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -12939,7 +13049,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798059446,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -12967,7 +13077,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798058278,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -12993,7 +13103,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798056783,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -13019,7 +13129,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798055891,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -13047,7 +13157,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798054994,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13075,7 +13185,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798054811,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13104,7 +13214,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798054765,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13130,7 +13240,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798054475,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -13156,7 +13266,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798053663,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -13185,7 +13295,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798053111,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13211,7 +13321,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798052591,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -13237,7 +13347,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798050322,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -13263,7 +13373,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798047474,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Summer 2027"
@@ -13289,7 +13399,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798047474,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -13315,7 +13425,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798047397,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13343,7 +13453,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798046070,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -13372,7 +13482,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798045497,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -13400,7 +13510,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798042096,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -13430,7 +13540,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798041543,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -13458,7 +13568,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798040704,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "quant",
   "terms": [
    "Summer 2027"
@@ -13486,7 +13596,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798040673,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -13514,7 +13624,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798040671,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -13542,7 +13652,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798040172,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -13570,7 +13680,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798039984,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -13601,7 +13711,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798038014,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13630,7 +13740,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798022411,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13659,7 +13769,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798019989,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -13677,6 +13787,32 @@
   "understudy_url": "https://understudy.live/apply/41986045?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "external--08f56bc5-cce9-425d-9c29-e94b626be877",
+  "company_name": "City of Huntsville",
+  "title": "GIS Technical Assistant Intern",
+  "url": "https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Huntsville, AL"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798005600,
+  "date_updated": 1798328538,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "08f56bc5-cce9-425d-9c29-e94b626be877"
+  },
+  "understudy_url": ""
+ },
+ {
   "id": "ashby-primordiant-3c8e2384-c723-4706-9b17-b990ba87402f",
   "company_name": "Primordiant",
   "title": "Intern, Robot Hardware",
@@ -13687,7 +13823,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797990199,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -13713,7 +13849,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984090,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13729,6 +13865,60 @@
   "understudy_url": ""
  },
  {
+  "id": "ashby-primordiant-947178f1-64d1-461c-a494-92557c7e3538",
+  "company_name": "Primordiant",
+  "title": "Intern, Robot Software",
+  "url": "https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Menlo Park"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797984000,
+  "date_updated": 1798328538,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "ashby",
+   "board": "primordiant",
+   "job_id": "947178f1-64d1-461c-a494-92557c7e3538"
+  },
+  "understudy_url": "https://understudy.live/apply/42468283?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-neurocrine|neurocrinecareers-r7582",
+  "company_name": "Neurocrine Biosciences",
+  "title": "Omnichannel Analytics Intern",
+  "url": "https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "San Diego, CA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797984000,
+  "date_updated": 1798328538,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "neurocrine|Neurocrinecareers",
+   "job_id": "R7582"
+  },
+  "understudy_url": "https://understudy.live/apply/42536864?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-neurocrine|neurocrinecareers-r7599",
   "company_name": "Neurocrine Biosciences",
   "title": "R&D IT Analyst & Applied AI Intern",
@@ -13739,7 +13929,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13757,30 +13947,32 @@
   "understudy_url": "https://understudy.live/apply/42536865?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "ashby-primordiant-947178f1-64d1-461c-a494-92557c7e3538",
-  "company_name": "Primordiant",
-  "title": "Intern, Robot Software",
-  "url": "https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538?utm_source=understudy&ref=understudy-list",
+  "id": "workday-hyvee|midwestheritagecareers-r266755",
+  "company_name": "Hyvee",
+  "title": "Financial Data Analyst Intern",
+  "url": "https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Menlo Park"
+   "West Des Moines, IA"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
-  "category": "swe",
+  "date_updated": 1798328538,
+  "category": "data",
   "terms": [
    "Unspecified"
   ],
-  "degrees": [],
+  "degrees": [
+   "Bachelor's"
+  ],
   "sponsorship": "Other",
   "on_simplify": true,
   "source": {
-   "ats": "ashby",
-   "board": "primordiant",
-   "job_id": "947178f1-64d1-461c-a494-92557c7e3538"
+   "ats": "workday",
+   "board": "hyvee|midwestheritagecareers",
+   "job_id": "R266755"
   },
-  "understudy_url": "https://understudy.live/apply/42468283?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/42560639?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "ashby-overviewenergy-c6f13e87-c70c-411d-9bd3-7d3484c56849",
@@ -13793,7 +13985,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -13812,118 +14004,6 @@
   "understudy_url": "https://understudy.live/apply/42171422?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-neurocrine|neurocrinecareers-r7582",
-  "company_name": "Neurocrine Biosciences",
-  "title": "Omnichannel Analytics Intern",
-  "url": "https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "San Diego, CA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797984000,
-  "date_updated": 1798315788,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "neurocrine|Neurocrinecareers",
-   "job_id": "R7582"
-  },
-  "understudy_url": "https://understudy.live/apply/42536864?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-neurocrine|neurocrinecareers-r7597",
-  "company_name": "Neurocrine Biosciences",
-  "title": "Clinical Solutions Data Engineering Intern",
-  "url": "https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "San Diego, CA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797984000,
-  "date_updated": 1798315788,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "neurocrine|Neurocrinecareers",
-   "job_id": "R7597"
-  },
-  "understudy_url": "https://understudy.live/apply/42536866?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-hyvee|midwestheritagecareers-r266755",
-  "company_name": "Hyvee",
-  "title": "Financial Data Analyst Intern",
-  "url": "https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "West Des Moines, IA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797984000,
-  "date_updated": 1798315788,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "hyvee|midwestheritagecareers",
-   "job_id": "R266755"
-  },
-  "understudy_url": "https://understudy.live/apply/42560639?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-bah|bah_jobs-r0255869",
-  "company_name": "Booz Allen",
-  "title": "Hardware Test Engineer Intern",
-  "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Rome, NY"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797984000,
-  "date_updated": 1798315788,
-  "category": "hardware",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "bah|bah_jobs",
-   "job_id": "R0255869"
-  },
-  "understudy_url": "https://understudy.live/apply/42225771?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-mosscm|moss_careers-r-3305",
   "company_name": "Mosscm",
   "title": "Data Analytics Intern",
@@ -13934,7 +14014,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -13952,6 +14032,62 @@
   "understudy_url": "https://understudy.live/apply/42225773?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-bah|bah_jobs-r0255869",
+  "company_name": "Booz Allen",
+  "title": "Hardware Test Engineer Intern",
+  "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Rome, NY"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797984000,
+  "date_updated": 1798328538,
+  "category": "hardware",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "bah|bah_jobs",
+   "job_id": "R0255869"
+  },
+  "understudy_url": "https://understudy.live/apply/42225771?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-neurocrine|neurocrinecareers-r7597",
+  "company_name": "Neurocrine Biosciences",
+  "title": "Clinical Solutions Data Engineering Intern",
+  "url": "https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "San Diego, CA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797984000,
+  "date_updated": 1798328538,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "neurocrine|Neurocrinecareers",
+   "job_id": "R7597"
+  },
+  "understudy_url": "https://understudy.live/apply/42536866?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workable-evolv-technology-0419c27b80",
   "company_name": "Evolv Technology",
   "title": "Electrical Engineering Intern (Summer 27')",
@@ -13962,7 +14098,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -13988,7 +14124,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -14007,6 +14143,35 @@
   "understudy_url": "https://understudy.live/apply/42225772?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-motorolasolutions|careers-r71914",
+  "company_name": "Motorola Solutions",
+  "title": "Data Scientist Intern",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Schaumburg, IL"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797984000,
+  "date_updated": 1798328538,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "motorolasolutions|Careers",
+   "job_id": "R71914"
+  },
+  "understudy_url": "https://understudy.live/apply/42171423?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-rhsc|delta_dental_of_michigan-jr101586",
   "company_name": "RHSC",
   "title": "Internship - Application Development",
@@ -14017,7 +14182,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -14045,7 +14210,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14074,7 +14239,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14093,64 +14258,6 @@
   "understudy_url": "https://understudy.live/apply/42507419?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-motorolasolutions|careers-r71914",
-  "company_name": "Motorola Solutions",
-  "title": "Data Scientist Intern",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Schaumburg, IL"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797984000,
-  "date_updated": 1798315788,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "motorolasolutions|Careers",
-   "job_id": "R71914"
-  },
-  "understudy_url": "https://understudy.live/apply/42171423?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "ashby-heron-power-2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48",
-  "company_name": "Heron Power",
-  "title": "Electronics Design Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Scotts Valley, CA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797984000,
-  "date_updated": 1798315788,
-  "category": "hardware",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "ashby",
-   "board": "heron-power",
-   "job_id": "2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48"
-  },
-  "understudy_url": "https://understudy.live/apply/41941890?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workable-evolv-technology-46d1f60503",
   "company_name": "Evolv Technology",
   "title": "ML Engineer Intern, Edge AI & Model Optimization (Summer 27)",
@@ -14161,7 +14268,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14193,7 +14300,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14211,6 +14318,35 @@
   "understudy_url": "https://understudy.live/apply/42287409?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "ashby-heron-power-2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48",
+  "company_name": "Heron Power",
+  "title": "Electronics Design Engineer Intern",
+  "url": "https://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Scotts Valley, CA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797984000,
+  "date_updated": 1798328538,
+  "category": "hardware",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "ashby",
+   "board": "heron-power",
+   "job_id": "2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48"
+  },
+  "understudy_url": "https://understudy.live/apply/41941890?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-analogdevices|external-r2610128",
   "company_name": "Analog Devices",
   "title": "AI and Agentic Engineering Intern",
@@ -14221,7 +14357,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14249,7 +14385,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14268,35 +14404,6 @@
   "understudy_url": "https://understudy.live/apply/42260962?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-micron|external-jr117333",
-  "company_name": "Micron Technology",
-  "title": "DRAM and Emerging Memory Test Development Engineer Intern",
-  "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Boise, ID"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797984000,
-  "date_updated": 1798315788,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "micron|External",
-   "job_id": "JR117333"
-  },
-  "understudy_url": "https://understudy.live/apply/42287411?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-viavisolutions|careers-260005457",
   "company_name": "Viavisolutions",
   "title": "Software Engineering Co-op",
@@ -14307,7 +14414,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -14336,7 +14443,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -14355,6 +14462,35 @@
   "understudy_url": "https://understudy.live/apply/42171421?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-micron|external-jr117333",
+  "company_name": "Micron Technology",
+  "title": "DRAM and Emerging Memory Test Development Engineer Intern",
+  "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Boise, ID"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797984000,
+  "date_updated": 1798328538,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "micron|External",
+   "job_id": "JR117333"
+  },
+  "understudy_url": "https://understudy.live/apply/42287411?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "external--3df0226b-2670-492e-93a0-7322a04323b6",
   "company_name": "Intel",
   "title": "High Speed Serdes Design Validation PEY Intern",
@@ -14365,7 +14501,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -14393,7 +14529,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14427,7 +14563,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -14455,7 +14591,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14484,7 +14620,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14510,7 +14646,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -14539,7 +14675,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14567,7 +14703,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -14596,7 +14732,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797982220,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14625,7 +14761,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797982218,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14653,7 +14789,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797982070,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -14679,7 +14815,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797981103,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14707,7 +14843,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797980702,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14735,7 +14871,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797980692,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14761,7 +14897,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797980691,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -14787,7 +14923,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797980487,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -14816,7 +14952,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797976974,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -14842,7 +14978,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797976162,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -14868,7 +15004,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797974862,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14897,7 +15033,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797973284,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -14927,7 +15063,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797969078,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14954,7 +15090,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797968701,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -14980,7 +15116,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797968330,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -15008,7 +15144,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797968033,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -15036,7 +15172,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797967672,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -15062,7 +15198,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797967598,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -15091,7 +15227,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797966686,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -15119,7 +15255,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797965708,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -15148,7 +15284,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797962599,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -15176,7 +15312,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797962492,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -15204,7 +15340,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797962144,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -15230,7 +15366,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797959505,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -15259,7 +15395,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797958559,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -15288,7 +15424,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797956577,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -15314,7 +15450,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797956149,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -15342,7 +15478,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797955285,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -15371,7 +15507,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797953562,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -15397,7 +15533,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797953511,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -15425,7 +15561,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797948077,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -15454,7 +15590,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797940800,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -15480,7 +15616,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797940800,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -15506,7 +15642,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797908130,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -15534,7 +15670,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797907530,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -15560,7 +15696,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905711,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -15588,7 +15724,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905706,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -15616,7 +15752,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905705,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -15644,7 +15780,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905704,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -15670,7 +15806,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905691,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -15698,7 +15834,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905688,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -15726,7 +15862,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905662,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -15754,7 +15890,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905657,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -15782,7 +15918,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905656,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -15810,7 +15946,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905656,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -15839,7 +15975,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905653,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -15868,7 +16004,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905652,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -15896,7 +16032,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905652,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -15925,7 +16061,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905651,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -15953,7 +16089,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905645,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -15982,7 +16118,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905641,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -16012,7 +16148,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905639,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -16040,7 +16176,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905639,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -16074,7 +16210,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905635,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -16102,7 +16238,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905634,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -16130,7 +16266,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905629,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -16159,7 +16295,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905626,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -16188,7 +16324,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905616,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -16217,7 +16353,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905612,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -16246,7 +16382,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905609,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -16276,7 +16412,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905608,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -16305,7 +16441,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905608,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -16336,7 +16472,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905607,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -16365,7 +16501,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905606,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -16394,7 +16530,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905606,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -16424,7 +16560,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905595,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -16453,7 +16589,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797901359,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -16479,7 +16615,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797901359,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -16505,7 +16641,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797898439,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -16533,7 +16669,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897983,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -16561,7 +16697,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -16591,7 +16727,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -16620,7 +16756,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -16648,7 +16784,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -16674,7 +16810,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -16702,7 +16838,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -16731,7 +16867,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -16750,34 +16886,6 @@
   "understudy_url": "https://understudy.live/apply/41754054?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-faithtechnologies|fti-r13516",
-  "company_name": "Faithtechnologies",
-  "title": "AI Engineer Intern",
-  "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Menasha, WI"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797897600,
-  "date_updated": 1798315788,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "faithtechnologies|fti",
-   "job_id": "R13516"
-  },
-  "understudy_url": "https://understudy.live/apply/41873763?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-bloomenergy|bloomenergycareers-jr-25946",
   "company_name": "Bloomenergy",
   "title": "System Test Engineering Software Intern",
@@ -16788,7 +16896,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -16807,33 +16915,32 @@
   "understudy_url": "https://understudy.live/apply/41873768?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "ashby-alterra-labs-2e1bc073-1526-4ed5-813d-7c961240c18c",
-  "company_name": "Alterra Labs",
-  "title": "Research Fellow (PhD)",
-  "url": "https://jobs.ashbyhq.com/Alterra-Labs/2e1bc073-1526-4ed5-813d-7c961240c18c?utm_source=understudy&ref=understudy-list",
+  "id": "workday-faithtechnologies|fti-r13516",
+  "company_name": "Faithtechnologies",
+  "title": "AI Engineer Intern",
+  "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "New York City"
+   "Menasha, WI"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
   ],
   "degrees": [
-   "Master's",
-   "PhD"
+   "Bachelor's"
   ],
   "sponsorship": "Other",
   "on_simplify": true,
   "source": {
-   "ats": "ashby",
-   "board": "alterra-labs",
-   "job_id": "2e1bc073-1526-4ed5-813d-7c961240c18c"
+   "ats": "workday",
+   "board": "faithtechnologies|fti",
+   "job_id": "R13516"
   },
-  "understudy_url": "https://understudy.live/apply/41754044?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/41873763?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "workday-itw|external-jr11781",
@@ -16862,7 +16969,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -16890,7 +16997,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -16919,7 +17026,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -16948,7 +17055,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -16967,6 +17074,35 @@
   "understudy_url": "https://understudy.live/apply/41754055?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "ashby-alterra-labs-2e1bc073-1526-4ed5-813d-7c961240c18c",
+  "company_name": "Alterra Labs",
+  "title": "Research Fellow (PhD)",
+  "url": "https://jobs.ashbyhq.com/Alterra-Labs/2e1bc073-1526-4ed5-813d-7c961240c18c?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "New York City"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797897600,
+  "date_updated": 1798328538,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "ashby",
+   "board": "alterra-labs",
+   "job_id": "2e1bc073-1526-4ed5-813d-7c961240c18c"
+  },
+  "understudy_url": "https://understudy.live/apply/41754044?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-roche|roche-ext-202612-131848",
   "company_name": "Roche (Genentech)",
   "title": "North America Data Support Intern",
@@ -16977,7 +17113,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17005,7 +17141,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17031,7 +17167,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -17059,7 +17195,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17087,7 +17223,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -17114,7 +17250,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17140,7 +17276,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17169,7 +17305,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -17198,7 +17334,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17224,7 +17360,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17250,7 +17386,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17278,7 +17414,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17304,7 +17440,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -17333,7 +17469,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -17362,7 +17498,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -17392,7 +17528,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17421,7 +17557,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897448,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17449,7 +17585,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897447,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -17475,7 +17611,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897425,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17503,7 +17639,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897128,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17531,7 +17667,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797896839,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17560,7 +17696,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797896295,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17589,7 +17725,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797896139,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -17617,7 +17753,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797895740,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17643,7 +17779,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797895737,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -17669,7 +17805,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797895737,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -17695,7 +17831,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797895714,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -17723,7 +17859,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797894705,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17751,7 +17887,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797894280,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17777,7 +17913,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797893733,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17803,7 +17939,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797893466,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17832,7 +17968,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797892591,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -17861,7 +17997,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797890808,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -17893,7 +18029,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797888126,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17919,7 +18055,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797888056,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -17945,7 +18081,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797887146,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -17971,7 +18107,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797887090,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Summer 2027"
@@ -17999,7 +18135,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797885372,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -18025,7 +18161,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797885338,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -18051,7 +18187,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797884451,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -18077,7 +18213,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797884334,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -18103,7 +18239,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797883936,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -18130,7 +18266,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797883441,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -18158,7 +18294,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797883381,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -18185,7 +18321,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797883292,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -18211,7 +18347,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797882710,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -18239,7 +18375,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797882647,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -18268,7 +18404,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797882271,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -18296,7 +18432,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797882097,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -18324,7 +18460,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797881749,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -18350,7 +18486,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797881749,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -18376,7 +18512,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797881446,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -18402,7 +18538,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797880969,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -18431,7 +18567,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797880625,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -18459,7 +18595,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797879240,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -18487,7 +18623,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797878602,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -18517,7 +18653,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797874828,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -18546,7 +18682,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797874386,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -18574,7 +18710,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797874111,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -18601,7 +18737,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797872097,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -18630,7 +18766,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797869914,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -18656,7 +18792,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797869145,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -18684,7 +18820,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797869113,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -18712,7 +18848,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797868892,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -18740,7 +18876,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797868413,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -18769,7 +18905,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797868202,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -18798,7 +18934,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797867210,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -18827,7 +18963,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797867210,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -18857,7 +18993,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797866934,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -18883,7 +19019,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797866817,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -18912,7 +19048,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797865707,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Unspecified"
@@ -18940,7 +19076,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797865696,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -18968,7 +19104,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797863557,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -18998,7 +19134,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797863480,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Summer 2027"
@@ -19027,7 +19163,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797862867,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "pm",
   "terms": [
    "Summer 2027"
@@ -19056,7 +19192,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797859611,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -19082,7 +19218,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797842777,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19098,6 +19234,34 @@
   "understudy_url": "https://understudy.live/apply/41093303?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "external--9711cf3c-136f-4cde-9a25-2d435fccecbf",
+  "company_name": "City of Mountain View",
+  "title": "Information Technology Intern - GIS",
+  "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Mountain View, CA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797840000,
+  "date_updated": 1798328538,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "9711cf3c-136f-4cde-9a25-2d435fccecbf"
+  },
+  "understudy_url": ""
+ },
+ {
   "id": "external--ec2467e5-f075-43eb-8445-c1ed5f544daa",
   "company_name": "Nsight",
   "title": "Marketing Analytics Intern",
@@ -19108,7 +19272,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797832800,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19134,7 +19298,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797829200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -19162,7 +19326,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797829200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19180,34 +19344,6 @@
   "understudy_url": ""
  },
  {
-  "id": "workday-alliance|nissanjobs-r00217433",
-  "company_name": "Alliance",
-  "title": "Customer Loyalty Data Analytics Intern",
-  "url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Franklin, TN"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797811200,
-  "date_updated": 1798315788,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "alliance|nissanjobs",
-   "job_id": "R00217433"
-  },
-  "understudy_url": "https://understudy.live/apply/41356271?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-nvidia|nvidiaexternalcareersite-jr2031589",
   "company_name": "NVIDIA",
   "title": "Treasury Accounting AI Solution Engineer Intern",
@@ -19219,7 +19355,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -19238,60 +19374,6 @@
   "understudy_url": "https://understudy.live/apply/41356279?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-gdit|external_career_site-rq233985-1",
-  "company_name": "General Dynamics Information Technology",
-  "title": "Data Analytics Associate Intern",
-  "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Falls Church, VA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797811200,
-  "date_updated": 1798315788,
-  "category": "data",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "gdit|external_career_site",
-   "job_id": "RQ233985-1"
-  },
-  "understudy_url": "https://understudy.live/apply/42560484?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-bah|bah_jobs-r0255712",
-  "company_name": "Booz Allen",
-  "title": "Software Engineer Intern",
-  "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "McLean, VA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797811200,
-  "date_updated": 1798315788,
-  "category": "swe",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "bah|bah_jobs",
-   "job_id": "R0255712"
-  },
-  "understudy_url": "https://understudy.live/apply/41231235?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-ruan|ruan_careers-2026-r124",
   "company_name": "Ruan",
   "title": "Application Development Intern",
@@ -19302,7 +19384,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -19320,6 +19402,32 @@
   "understudy_url": "https://understudy.live/apply/42549920?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-gdit|external_career_site-rq233985-1",
+  "company_name": "General Dynamics Information Technology",
+  "title": "Data Analytics Associate Intern",
+  "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Falls Church, VA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797811200,
+  "date_updated": 1798328538,
+  "category": "data",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "gdit|external_career_site",
+   "job_id": "RQ233985-1"
+  },
+  "understudy_url": "https://understudy.live/apply/42560484?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-tmobile|external-req385137",
   "company_name": "T-Mobile",
   "title": "Product Manager Intern - AI Consumer Services",
@@ -19330,7 +19438,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19349,20 +19457,20 @@
   "understudy_url": "https://understudy.live/apply/41231241?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-sargentlundy|sargentlundycareers-jr-2026-25889",
-  "company_name": "Sargent & Lundy",
-  "title": "Software Engineer Intern - Summer 2027",
-  "url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889?utm_source=understudy&ref=understudy-list",
+  "id": "workday-alliance|nissanjobs-r00217433",
+  "company_name": "Alliance",
+  "title": "Customer Loyalty Data Analytics Intern",
+  "url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Chicago, IL"
+   "Franklin, TN"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
-  "category": "swe",
+  "date_updated": 1798328538,
+  "category": "data",
   "terms": [
-   "Summer 2027"
+   "Unspecified"
   ],
   "degrees": [
    "Bachelor's"
@@ -19371,10 +19479,38 @@
   "on_simplify": true,
   "source": {
    "ats": "workday",
-   "board": "sargentlundy|SargentLundyCareers",
-   "job_id": "JR-2026-25889"
+   "board": "alliance|nissanjobs",
+   "job_id": "R00217433"
   },
-  "understudy_url": "https://understudy.live/apply/42549925?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/41356271?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-bah|bah_jobs-r0255712",
+  "company_name": "Booz Allen",
+  "title": "Software Engineer Intern",
+  "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "McLean, VA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797811200,
+  "date_updated": 1798328538,
+  "category": "swe",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "bah|bah_jobs",
+   "job_id": "R0255712"
+  },
+  "understudy_url": "https://understudy.live/apply/41231235?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "workday-sargentlundy|sargentlundycareers-jr-2026-25986",
@@ -19387,7 +19523,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19405,6 +19541,34 @@
   "understudy_url": "https://understudy.live/apply/42549926?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-sargentlundy|sargentlundycareers-jr-2026-25889",
+  "company_name": "Sargent & Lundy",
+  "title": "Software Engineer Intern - Summer 2027",
+  "url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Chicago, IL"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797811200,
+  "date_updated": 1798328538,
+  "category": "swe",
+  "terms": [
+   "Summer 2027"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "sargentlundy|SargentLundyCareers",
+   "job_id": "JR-2026-25889"
+  },
+  "understudy_url": "https://understudy.live/apply/42549925?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-sargentlundy|sargentlundycareers-jr-2026-25857",
   "company_name": "Sargent & Lundy",
   "title": "AI & Automation Intern",
@@ -19415,7 +19579,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19450,7 +19614,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19468,6 +19632,34 @@
   "understudy_url": "https://understudy.live/apply/41231245?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-analogdevices|external-r267445",
+  "company_name": "Analog Devices",
+  "title": "Systems Integration Engineering Intern",
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Systems-Integration-Engineering-Intern_R267445?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Wilmington, MA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797811200,
+  "date_updated": 1798328538,
+  "category": "hardware",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "analogdevices|External",
+   "job_id": "R267445"
+  },
+  "understudy_url": "https://understudy.live/apply/41356277?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-takeda|external-r0193739",
   "company_name": "Takeda",
   "title": "Business Excellence Intern",
@@ -19478,7 +19670,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19497,62 +19689,6 @@
   "understudy_url": "https://understudy.live/apply/42507420?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-analogdevices|external-r267445",
-  "company_name": "Analog Devices",
-  "title": "Systems Integration Engineering Intern",
-  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Systems-Integration-Engineering-Intern_R267445?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Wilmington, MA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797811200,
-  "date_updated": 1798315788,
-  "category": "hardware",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "analogdevices|External",
-   "job_id": "R267445"
-  },
-  "understudy_url": "https://understudy.live/apply/41356277?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-santander|santandercareers-req1643055",
-  "company_name": "Santander",
-  "title": "Risk Model Development Intern",
-  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Boston, MA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797811200,
-  "date_updated": 1798315788,
-  "category": "quant",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "santander|SantanderCareers",
-   "job_id": "Req1643055"
-  },
-  "understudy_url": "https://understudy.live/apply/41231228?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-tcbrands|callaway-careers-jr2023-17029",
   "company_name": "Tcbrands",
   "title": "Artificial Intelligence Intern",
@@ -19563,7 +19699,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19581,6 +19717,34 @@
   "understudy_url": "https://understudy.live/apply/41231238?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-santander|santandercareers-req1643055",
+  "company_name": "Santander",
+  "title": "Risk Model Development Intern",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Boston, MA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797811200,
+  "date_updated": 1798328538,
+  "category": "quant",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "santander|SantanderCareers",
+   "job_id": "Req1643055"
+  },
+  "understudy_url": "https://understudy.live/apply/41231228?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-statestreet|global-r-802460",
   "company_name": "State Street",
   "title": "Software Engineer/AI Engineering Technology Intern",
@@ -19592,7 +19756,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19622,7 +19786,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -19641,6 +19805,34 @@
   "understudy_url": "https://understudy.live/apply/41231242?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-santander|santandercareers-req1643005",
+  "company_name": "Santander",
+  "title": "Digital Product Management Intern",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Boston, MA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797811200,
+  "date_updated": 1798328538,
+  "category": "pm",
+  "terms": [
+   "Unspecified"
+  ],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Does Not Offer Sponsorship",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "santander|SantanderCareers",
+   "job_id": "Req1643005"
+  },
+  "understudy_url": "https://understudy.live/apply/41231227?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-asml|asmlext1-j-00361586",
   "company_name": "ASML",
   "title": "Algorithm Apps Engineer Intern",
@@ -19651,7 +19843,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -19680,7 +19872,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19698,34 +19890,6 @@
   "understudy_url": "https://understudy.live/apply/41231237?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-santander|santandercareers-req1643005",
-  "company_name": "Santander",
-  "title": "Digital Product Management Intern",
-  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Boston, MA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797811200,
-  "date_updated": 1798315788,
-  "category": "pm",
-  "terms": [
-   "Unspecified"
-  ],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Does Not Offer Sponsorship",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "santander|SantanderCareers",
-   "job_id": "Req1643005"
-  },
-  "understudy_url": "https://understudy.live/apply/41231227?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "external--bf3a9d5a-4f0d-43a5-96ee-75a9bb708b03",
   "company_name": "SPAICE Technology",
   "title": "Computer Vision Intern",
@@ -19736,7 +19900,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19765,7 +19929,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -19793,7 +19957,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -19819,7 +19983,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -19845,7 +20009,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19874,7 +20038,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19902,7 +20066,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19930,7 +20094,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19960,7 +20124,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -19989,7 +20153,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -20015,7 +20179,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "quant",
   "terms": [
    "Unspecified"
@@ -20041,7 +20205,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -20069,7 +20233,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -20097,7 +20261,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -20125,7 +20289,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -20153,7 +20317,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -20181,7 +20345,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -20209,7 +20373,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Unspecified"
@@ -20237,7 +20401,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797811200,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -20263,7 +20427,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797802437,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "swe",
   "terms": [
    "Summer 2027"
@@ -20289,7 +20453,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797724800,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "hardware",
   "terms": [
    "Unspecified"
@@ -20318,7 +20482,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797724800,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
@@ -20348,7 +20512,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797724800,
-  "date_updated": 1798315788,
+  "date_updated": 1798328538,
   "category": "data",
   "terms": [
    "Unspecified"
